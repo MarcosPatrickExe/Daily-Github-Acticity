@@ -1,14 +1,10 @@
 {
-  "gerado_em": "2026-12-03T17:25:49.009420+00:00",
-  "gerado_em_local": "03/12/2026 14:25:49",
+  "gerado_em": "2026-12-04T22:41:48.249578+00:00",
+  "gerado_em_local": "04/12/2026 19:41:48",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
     "handle": "@patrickson_plays",
-    "inscritos_texto": "142 inscritos",
-    "inscritos": 142,
-    "videos_texto": "272 vídeos",
-    "total_videos": 272,
     "avatar_url": "https://yt3.googleusercontent.com/b2ZUlz1f8YCGHxVC8xFRl9OGkhbr8MV9EJ8zHJXWpM9d6CTzPFwIfHjMchiFW9YpqApeKw04lPo=s160-c-k-c0x00ffffff-no-rj",
     "banner_url": "https://yt3.googleusercontent.com/W6ChJKxvDZcmuub2CihQqJFhoCDBXoV5rxOPw8OEH0w33X0Xb4c2dQNWK1IoEIEbHenpQC8D=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
     "descricao": "🎮 Eaaeee! Seja bem-vindo(a)!  Me chamo PTKzin 😎\nJogo há anos e sou viciado em jogos do gênero Metroidvania e Terror 💀🔥\nAqui você verá as minhas melhores gameplays, momentos insanos e aquela zueira que não pode faltar 😂\nEntão senta aí, pega a pipoca e vem acompanhar minhas aventuras!🎮",
@@ -17,8 +13,12 @@
     "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB0Xu_75SQQIHVjaTmGBYuQ",
     "palavras_chave": "gameplay tiro games \"rocket league\" \"call of duty\" \"black ops\" battlefield \"left for dead\" Fortnite \"gameplay de fortnite\" live \"elden ring\" \"elden ring nightreign\" nightreign \"dark souls\" jogos \"left for dead 2\" patrickson_plays ptk_joga PTK_Joga alanzoka \"pc gamer\" terror \"ptk joga\" \"PTK joga\" \"patrickson plays\" patricksonplays silksong \"jogando silksong\" \"hollow knight\" hollowknight ptk patrickson plays PTK ptkjoga PTKjoga",
     "pais": "Brasil",
-    "visualizacoes_texto": "45.582 visualizações",
-    "visualizacoes_totais": 45582,
+    "inscritos_texto": "142 inscritos",
+    "inscritos": 142,
+    "videos_texto": "273 vídeos",
+    "total_videos": 273,
+    "visualizacoes_texto": "46.809 visualizações",
+    "visualizacoes_totais": 46809,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -49,19 +49,30 @@
   },
   "videos": [
     {
+      "video_id": "jw9UkcBIIJA",
+      "tipo": "video",
+      "titulo": "É HOJE QUE PEGO ESSE TOKEN #fortnite ",
+      "url": "https://www.youtube.com/watch?v=jw9UkcBIIJA",
+      "thumbnail": "https://i.ytimg.com/vi/jw9UkcBIIJA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDgHvNuzO9-EIEZAjQMJXXswbz5pw",
+      "visualizacoes_texto": "26 visualizações",
+      "visualizacoes": 26,
+      "publicado_texto": "há 1 dia",
+      "duracao": "17:16",
+      "curtidas_texto": "2",
+      "curtidas": 2
+    },
+    {
       "video_id": "J7R3jbRiKNg",
       "tipo": "video",
       "titulo": "A CAÇADA AO TOKEN NO FORTNITE!",
       "url": "https://www.youtube.com/watch?v=J7R3jbRiKNg",
       "thumbnail": "https://i.ytimg.com/vi/J7R3jbRiKNg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA9IEjjV13gSmPeLjNileH4Awh5UQ",
-      "visualizacoes_texto": "45 visualizações",
-      "visualizacoes": 45,
-      "publicado_texto": "há 2 dias",
+      "visualizacoes_texto": "61 visualizações",
+      "visualizacoes": 61,
+      "publicado_texto": "há 3 dias",
       "duracao": "23:01",
       "curtidas_texto": "4",
-      "curtidas": 4,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 4
     },
     {
       "video_id": "dS7wPFJTgfM",
@@ -71,12 +82,10 @@
       "thumbnail": "https://i.ytimg.com/vi/dS7wPFJTgfM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDvk1Dt5LNUj74FaSWgHJZzucjWgg",
       "visualizacoes_texto": "6 visualizações",
       "visualizacoes": 6,
-      "publicado_texto": "há 4 dias",
+      "publicado_texto": "há 5 dias",
       "duracao": "24:55",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
       "video_id": "u9cqKmOZxp4",
@@ -86,12 +95,10 @@
       "thumbnail": "https://i.ytimg.com/vi/u9cqKmOZxp4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDJonF3zMgIRbDszw60WE3URNcU0Q",
       "visualizacoes_texto": "31 visualizações",
       "visualizacoes": 31,
-      "publicado_texto": "há 6 dias",
+      "publicado_texto": "há 7 dias",
       "duracao": "5:51",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
       "video_id": "iIogmqr7Wj8",
@@ -101,12 +108,10 @@
       "thumbnail": "https://i.ytimg.com/vi/iIogmqr7Wj8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDNhSSv2VNr4a65qtdpcDREbkf5QQ",
       "visualizacoes_texto": "3 visualizações",
       "visualizacoes": 3,
-      "publicado_texto": "há 7 dias",
+      "publicado_texto": "há 8 dias",
       "duracao": "24:31",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
       "video_id": "8-2KBxFIoEE",
@@ -116,12 +121,10 @@
       "thumbnail": "https://i.ytimg.com/vi/8-2KBxFIoEE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBgJDNsXTMGsinoi2pKxwf3uPUbCg",
       "visualizacoes_texto": "56 visualizações",
       "visualizacoes": 56,
-      "publicado_texto": "há 8 dias",
+      "publicado_texto": "há 10 dias",
       "duracao": "11:52",
       "curtidas_texto": "2",
-      "curtidas": 2,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 2
     },
     {
       "video_id": "okE-BHHgI-U",
@@ -131,12 +134,10 @@
       "thumbnail": "https://i.ytimg.com/vi/okE-BHHgI-U/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBciKdxx86sMRWutfJwYt_ZjqKCrg",
       "visualizacoes_texto": "7 visualizações",
       "visualizacoes": 7,
-      "publicado_texto": "há 12 dias",
+      "publicado_texto": "há 13 dias",
       "duracao": "14:36",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
       "video_id": "eIupC7l_GN8",
@@ -149,9 +150,7 @@
       "publicado_texto": "há 2 semanas",
       "duracao": "11:41",
       "curtidas_texto": "2",
-      "curtidas": 2,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 2
     },
     {
       "video_id": "jHPLQQb1acQ",
@@ -164,9 +163,7 @@
       "publicado_texto": "há 2 semanas",
       "duracao": "17:33",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
       "video_id": "qN4PTYacOFw",
@@ -179,24 +176,35 @@
       "publicado_texto": "há 3 semanas",
       "duracao": "13:36",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
-      "video_id": "uttFAwqnZ44",
-      "tipo": "video",
-      "titulo": "conheci o Hefesto e apanhei para os Talos 🥲 (parte 2)",
-      "url": "https://www.youtube.com/watch?v=uttFAwqnZ44",
-      "thumbnail": "https://i.ytimg.com/vi/uttFAwqnZ44/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBCky0JD53PpwvHkWnB3d3uI-GBKw",
-      "visualizacoes_texto": "13 visualizações",
-      "visualizacoes": 13,
-      "publicado_texto": "há 3 semanas",
-      "duracao": "14:01",
-      "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "video_id": "vocWrOI4Y48",
+      "tipo": "short",
+      "titulo": "Nada do token 😭😭🥺    #shorts #fortniteclips",
+      "url": "https://www.youtube.com/watch?v=vocWrOI4Y48",
+      "thumbnail": "https://i.ytimg.com/vi/vocWrOI4Y48/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDL4XYjOOM8poVskm4iHAcfwofz1A",
+      "visualizacoes_texto": "7 visualizações",
+      "visualizacoes": 7,
+      "curtidas_texto": "0",
+      "duracao_segundos": 42,
+      "descricao": "🎮 Neste Short, os melhores momentos da minha live de Fortnite em que eu chamo o meu mascote e tento escapar do Boys, que ainda me acerta um tiro. 😂\nQuando a musiquinha toca, já sei que ele está perto... mas dessa vez me distanciei e ele ficou bem longe! 🎵\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Fortnite\n🔴 AO VIVO no domingo às 19h\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #Fortnite #FortniteBR #Gameplay #MelhoresMomentos #BuscaDeBaus #Squad",
+      "tags": [
+        "Fortnite",
+        "Fortnite Battle Royale",
+        "Fortnite Lego",
+        "Fortnite Oscar valioso",
+        "Fortnite baús",
+        "Fortnite gameplay",
+        "PTK",
+        "PTKPlays",
+        "gameplay brasileiro",
+        "melhores momentos",
+        "squad Fortnite",
+        "token Fortnite"
+      ],
+      "publicado_em": "2026-12-04T10:30:27-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "s1-Y5PlZYdk",
@@ -204,12 +212,26 @@
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
       "thumbnail": "https://i.ytimg.com/vi/s1-Y5PlZYdk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCIw8lzJ-xRCdiNudfoP8Ts6YldYw",
-      "visualizacoes_texto": "1.134 visualizações",
-      "visualizacoes": 1134,
-      "curtidas_texto": "12",
-      "curtidas": 12,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "visualizacoes_texto": "1,2 mil visualizações",
+      "visualizacoes": 1200,
+      "curtidas_texto": "13",
+      "curtidas": 13,
+      "duracao_segundos": 30,
+      "descricao": "🎮 Esse Short tem um trecho da minha live de Fortnite em que eu troco de escopeta porque a primeira demora demais pra atirar, e o Moe pede pra eu ativar o escudinho. ⚔️\n🤣 Quando eu percebo, só depois de pegar, que a frutinha é do One Piece, e falo que faz tempo que não jogo esse jogo, eu começo a rir sozinho. 😂\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Fortnite\n🔴 AO VIVO aos Domingos às 19h!\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #fortnite #fortnitebr #battleroyale #tokenlendario #gameplay #cortes",
+      "tags": [
+        "PTK",
+        "PTKPlays",
+        "battle royale",
+        "fortnite",
+        "fortnite baús",
+        "fortnite br",
+        "fortnite picareta dourada",
+        "fortnite squad aleatório",
+        "fortnite token lendário",
+        "gameplay fortnite"
+      ],
+      "publicado_em": "2026-12-02T13:00:18-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "vjS4IWNiMfo",
@@ -217,12 +239,28 @@
       "titulo": "ODEIO esse LABIRINTOOO",
       "url": "https://www.youtube.com/watch?v=vjS4IWNiMfo",
       "thumbnail": "https://i.ytimg.com/vi/vjS4IWNiMfo/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLAM5RwSwL44Ny1JxIpT7XPIdKFnng",
-      "visualizacoes_texto": "264 visualizações",
-      "visualizacoes": 264,
+      "visualizacoes_texto": "275 visualizações",
+      "visualizacoes": 275,
       "curtidas_texto": "4",
       "curtidas": 4,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 96,
+      "descricao": "🎮 Cortes da minha live de Resident Evil 4 Remake: o Leon apanha de um suplex e a briga com os inimigos vira bagunça logo depois.\n😂 \"Ainda bem que eu corri, peguei distância ali, né?\" depois de tudo, dá pra ver que a fuga foi a melhor decisão! 🔥\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Resident Evil 4 Remake\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #ResidentEvil4 #RE4Remake #Leon #Ashley #BrokenButterfly #JogosDeTerror #Gameplay #Capcom",
+      "tags": [
+        "Ashley Graham",
+        "Broken Butterfly",
+        "Capcom",
+        "Leon Kennedy",
+        "PTK",
+        "PTKPlays",
+        "RE4 Remake",
+        "Resident Evil 4",
+        "Resident Evil 4 Remake",
+        "gameplay português",
+        "jogo de terror",
+        "melhores momentos"
+      ],
+      "publicado_em": "2026-12-01T07:30:00-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "0Xn0xG_kAwU",
@@ -230,12 +268,28 @@
       "titulo": "DOG MALDITO 😡  #re4remake #shorts",
       "url": "https://www.youtube.com/watch?v=0Xn0xG_kAwU",
       "thumbnail": "https://i.ytimg.com/vi/0Xn0xG_kAwU/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCuM6ViD0wXOGtKOWpYtzKrhwTNFQ",
-      "visualizacoes_texto": "231 visualizações",
-      "visualizacoes": 231,
+      "visualizacoes_texto": "233 visualizações",
+      "visualizacoes": 233,
       "curtidas_texto": "5",
       "curtidas": 5,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 62,
+      "descricao": "🎮 Cortes da minha live de Resident Evil 4 Remake: o Leon mandando um joelhado que quebra o baú, e o tesouro aparece logo ali.\n😂 O Leon chuta tudo e a canela não quebra, o \"osso de ferro\" tá em outro nível! 🔥\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Resident Evil 4 Remake\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #ResidentEvil4 #RE4Remake #Leon #Ashley #BrokenButterfly #JogosDeTerror #Gameplay #Capcom",
+      "tags": [
+        "Ashley Graham",
+        "Broken Butterfly",
+        "Capcom",
+        "Leon Kennedy",
+        "PTK",
+        "PTKPlays",
+        "RE4 Remake",
+        "Resident Evil 4",
+        "Resident Evil 4 Remake",
+        "gameplay português",
+        "jogo de terror",
+        "melhores momentos"
+      ],
+      "publicado_em": "2026-11-30T07:30:37-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "RWpB0eyTKRk",
@@ -247,21 +301,24 @@
       "visualizacoes": 80,
       "curtidas_texto": "5",
       "curtidas": 5,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
-    },
-    {
-      "video_id": "eWgkQLncILc",
-      "tipo": "short",
-      "titulo": "o QUE FOI ISSO???? 😱",
-      "url": "https://www.youtube.com/watch?v=eWgkQLncILc",
-      "thumbnail": "https://i.ytimg.com/vi/eWgkQLncILc/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBiKFQeFKcc5FXGck3KtvTvJXOWqQ",
-      "visualizacoes_texto": "93 visualizações",
-      "visualizacoes": 93,
-      "curtidas_texto": "2",
-      "curtidas": 2,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 57,
+      "descricao": "🔪 Este Short mostra os cortes da minha live de Resident Evil 4 Remake em que eu tento dar um suplex e vejo a faca desgastando no pior momento.\n😅 Eu já reclamo que faca não se recupera no combate, e o Ganado nem espera eu terminar a frase!\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Resident Evil 4 Remake\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #ResidentEvil4 #RE4Remake #RE4 #Leon #Capcom #PS5 #Gameplay #Survival",
+      "tags": [
+        "Ada Wong",
+        "Gameplay PS5",
+        "Gameplay brasileiro",
+        "Leon Kennedy",
+        "PTK",
+        "PTKPlays",
+        "RE4 Remake",
+        "Resident Evil 4",
+        "Resident Evil 4 Remake",
+        "Suplex",
+        "Survival horror",
+        "Titã"
+      ],
+      "publicado_em": "2026-11-24T07:00:35-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "iA6r5iQPD1A",
@@ -269,14 +326,12 @@
       "titulo": "🔴🏴‍☠️ CADÊ ESSE TOKEN PIRATA ??????????   #fortnite",
       "url": "https://www.youtube.com/watch?v=iA6r5iQPD1A",
       "thumbnail": "https://i.ytimg.com/vi/iA6r5iQPD1A/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC_r-6p_d_QRbFYMHt0RGLmRcbbCA",
-      "visualizacoes_texto": "155 visualizações",
-      "visualizacoes": 155,
-      "publicado_texto": "Transmitido há 3 dias",
+      "visualizacoes_texto": "156 visualizações",
+      "visualizacoes": 156,
+      "publicado_texto": "Transmitido há 4 dias",
       "duracao": "3:37:09",
       "curtidas_texto": "3",
-      "curtidas": 3,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 3
     },
     {
       "video_id": "_cxi9q8_aTQ",
@@ -286,12 +341,10 @@
       "thumbnail": "https://i.ytimg.com/vi/_cxi9q8_aTQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA7TZdPXUgHSSML0pDq8NjAYRlRsg",
       "visualizacoes_texto": "144 visualizações",
       "visualizacoes": 144,
-      "publicado_texto": "Transmitido há 4 dias",
+      "publicado_texto": "Transmitido há 5 dias",
       "duracao": "1:58:08",
       "curtidas_texto": "6",
-      "curtidas": 6,
-      "comentarios_texto": "2 comentários",
-      "comentarios": 2
+      "curtidas": 6
     },
     {
       "video_id": "GrS9NTTBl1w",
@@ -301,12 +354,10 @@
       "thumbnail": "https://i.ytimg.com/vi/GrS9NTTBl1w/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC5dLRFrX5Dp7AKRxQucOdPqcma8A",
       "visualizacoes_texto": "58 visualizações",
       "visualizacoes": 58,
-      "publicado_texto": "Transmitido há 10 dias",
+      "publicado_texto": "Transmitido há 11 dias",
       "duracao": "1:24:50",
       "curtidas_texto": "3",
-      "curtidas": 3,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 3
     }
   ],
   "playlists": [
@@ -398,8 +449,8 @@
       "playlist_id": "PLn1eC3WaPHoayotu94qxi-oaELxdaIVig",
       "titulo": "Shorts do canal",
       "url": "https://www.youtube.com/playlist?list=PLn1eC3WaPHoayotu94qxi-oaELxdaIVig",
-      "videos_texto": "47 vídeos",
-      "total_videos": 47
+      "videos_texto": "48 vídeos",
+      "total_videos": 48
     },
     {
       "playlist_id": "PLn1eC3WaPHoZ5O43kJ2IKzovux8BUW8ab",
@@ -490,137 +541,164 @@
     "por_tipo": {
       "video": {
         "quantidade": 10,
-        "visualizacoes_soma": 297,
-        "curtidas_soma": 15,
+        "visualizacoes_soma": 326,
+        "curtidas_soma": 16,
         "comentarios_soma": 0,
-        "visualizacoes_media": 29.7,
-        "taxa_engajamento_pct": 5.05
+        "visualizacoes_media": 32.6,
+        "taxa_engajamento_pct": 4.91
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 1802,
-        "curtidas_soma": 28,
+        "visualizacoes_soma": 1795,
+        "curtidas_soma": 27,
         "comentarios_soma": 0,
-        "visualizacoes_media": 360.4,
-        "taxa_engajamento_pct": 1.55
+        "visualizacoes_media": 359.0,
+        "taxa_engajamento_pct": 1.5
       },
       "live": {
         "quantidade": 3,
-        "visualizacoes_soma": 357,
+        "visualizacoes_soma": 358,
         "curtidas_soma": 12,
-        "comentarios_soma": 2,
-        "visualizacoes_media": 119.0,
-        "taxa_engajamento_pct": 3.92
+        "comentarios_soma": 0,
+        "visualizacoes_media": 119.3,
+        "taxa_engajamento_pct": 3.35
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 2456,
+    "visualizacoes_soma": 2479,
     "curtidas_soma": 55,
-    "comentarios_soma": 2,
-    "visualizacoes_media": 136.4,
+    "comentarios_soma": 0,
+    "visualizacoes_media": 137.7,
     "curtidas_media": 3.1,
-    "comentarios_media": 0.1,
-    "taxa_engajamento_pct": 2.32,
+    "comentarios_media": 0.0,
+    "taxa_engajamento_pct": 2.22,
     "video_mais_visto": {
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
-      "visualizacoes": 1134
+      "visualizacoes": 1200
     },
     "video_mais_curtido": {
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
-      "curtidas": 12
+      "curtidas": 13
     }
   },
-  "avisos": [],
+  "avisos": [
+    "Contagem de comentários não carregou a tempo no vídeo jw9UkcBIIJA.",
+    "Contagem de comentários não carregou a tempo no vídeo J7R3jbRiKNg.",
+    "Contagem de comentários não carregou a tempo no vídeo dS7wPFJTgfM.",
+    "Contagem de comentários não carregou a tempo no vídeo u9cqKmOZxp4.",
+    "Contagem de comentários não carregou a tempo no vídeo iIogmqr7Wj8.",
+    "Contagem de comentários não carregou a tempo no vídeo 8-2KBxFIoEE.",
+    "Contagem de comentários não carregou a tempo no vídeo okE-BHHgI-U.",
+    "Contagem de comentários não carregou a tempo no vídeo eIupC7l_GN8.",
+    "Contagem de comentários não carregou a tempo no vídeo jHPLQQb1acQ.",
+    "Contagem de comentários não carregou a tempo no vídeo qN4PTYacOFw.",
+    "Contagem de comentários não carregou a tempo no vídeo vocWrOI4Y48.",
+    "Contagem de comentários não carregou a tempo no vídeo s1-Y5PlZYdk.",
+    "Contagem de comentários não carregou a tempo no vídeo vjS4IWNiMfo.",
+    "Contagem de comentários não carregou a tempo no vídeo 0Xn0xG_kAwU.",
+    "Contagem de comentários não carregou a tempo no vídeo RWpB0eyTKRk.",
+    "Contagem de comentários não carregou a tempo no vídeo iA6r5iQPD1A.",
+    "Contagem de comentários não carregou a tempo no vídeo _cxi9q8_aTQ.",
+    "Contagem de comentários não carregou a tempo no vídeo GrS9NTTBl1w."
+  ],
   "tendencia": {
     "atual": {
       "inscritos": 142,
-      "total_videos": 272,
-      "visualizacoes_totais": 45582
+      "total_videos": 273,
+      "visualizacoes_totais": 46809
     },
     "comparacoes": [
       {
         "janela": "1 dia",
-        "data": "2026-12-02",
+        "data": "2026-12-03",
         "dias": 1,
         "deltas": {
-          "inscritos": 1,
+          "inscritos": 0,
           "total_videos": 1,
-          "visualizacoes_totais": 229
+          "visualizacoes_totais": 1227
         }
       },
       {
         "janela": "7 dias",
-        "data": "2026-11-26",
+        "data": "2026-11-27",
         "dias": 7,
         "deltas": {
           "inscritos": 8,
           "total_videos": 8,
-          "visualizacoes_totais": 882
+          "visualizacoes_totais": 2092
         }
       },
       {
         "janela": "30 dias",
-        "data": "2026-11-03",
+        "data": "2026-11-04",
         "dias": 30,
         "deltas": {
-          "inscritos": 14,
-          "total_videos": 27,
-          "visualizacoes_totais": 3867
+          "inscritos": 12,
+          "total_videos": 25,
+          "visualizacoes_totais": 4654
         }
       }
     ]
   },
   "crescimento_videos": {
-    "referencia": "2026-12-02",
+    "referencia": "2026-12-03",
     "destaques": [
+      {
+        "video_id": "s1-Y5PlZYdk",
+        "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
+        "visualizacoes": 1200,
+        "delta_visualizacoes": 66,
+        "delta_curtidas": 1
+      },
+      {
+        "video_id": "J7R3jbRiKNg",
+        "titulo": "A CAÇADA AO TOKEN NO FORTNITE!",
+        "visualizacoes": 61,
+        "delta_visualizacoes": 16,
+        "delta_curtidas": 0
+      },
       {
         "video_id": "vjS4IWNiMfo",
         "titulo": "ODEIO esse LABIRINTOOO",
-        "visualizacoes": 264,
-        "delta_visualizacoes": 88,
+        "visualizacoes": 275,
+        "delta_visualizacoes": 11,
         "delta_curtidas": 0
       },
       {
         "video_id": "0Xn0xG_kAwU",
         "titulo": "DOG MALDITO 😡  #re4remake #shorts",
-        "visualizacoes": 231,
-        "delta_visualizacoes": 34,
+        "visualizacoes": 233,
+        "delta_visualizacoes": 2,
         "delta_curtidas": 0
       },
       {
-        "video_id": "J7R3jbRiKNg",
-        "titulo": "A CAÇADA AO TOKEN NO FORTNITE!",
-        "visualizacoes": 45,
-        "delta_visualizacoes": 13,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "RWpB0eyTKRk",
-        "titulo": "meu PRIMEIRO SUPLEX no RE4 remake",
-        "visualizacoes": 80,
-        "delta_visualizacoes": 4,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "eWgkQLncILc",
-        "titulo": "o QUE FOI ISSO???? 😱",
-        "visualizacoes": 93,
-        "delta_visualizacoes": 4,
+        "video_id": "iA6r5iQPD1A",
+        "titulo": "🔴🏴‍☠️ CADÊ ESSE TOKEN PIRATA ??????????   #fortnite",
+        "visualizacoes": 156,
+        "delta_visualizacoes": 1,
         "delta_curtidas": 0
       }
     ],
     "novos": [
       {
-        "video_id": "s1-Y5PlZYdk",
-        "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
-        "visualizacoes": 1134
+        "video_id": "jw9UkcBIIJA",
+        "titulo": "É HOJE QUE PEGO ESSE TOKEN #fortnite ",
+        "visualizacoes": 26
+      },
+      {
+        "video_id": "vocWrOI4Y48",
+        "titulo": "Nada do token 😭😭🥺    #shorts #fortniteclips",
+        "visualizacoes": 7
       }
     ]
   },
   "diagnostico": {
-    "ok": true,
-    "problemas": []
+    "ok": false,
+    "problemas": [
+      "18 de 18 vídeos sem comentários — provável mudança no layout do YouTube.",
+      "A coleta registrou 18 aviso(s) — veja a seção de avisos."
+    ]
   }
 }
