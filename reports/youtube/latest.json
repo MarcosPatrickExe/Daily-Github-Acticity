@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-08T04:33:19.820147+00:00",
-  "gerado_em_local": "08/12/2026 01:33:19",
+  "gerado_em": "2026-12-09T01:24:44.988884+00:00",
+  "gerado_em_local": "08/12/2026 22:24:44",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
@@ -15,10 +15,10 @@
     "pais": "Brasil",
     "inscritos_texto": "144 inscritos",
     "inscritos": 144,
-    "videos_texto": "278 vídeos",
-    "total_videos": 278,
-    "visualizacoes_texto": "47.272 visualizações",
-    "visualizacoes_totais": 47272,
+    "videos_texto": "279 vídeos",
+    "total_videos": 279,
+    "visualizacoes_texto": "47.283 visualizações",
+    "visualizacoes_totais": 47283,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -49,6 +49,21 @@
   },
   "videos": [
     {
+      "video_id": "ht-D4CC7qGQ",
+      "tipo": "video",
+      "titulo": "tive ACESSO EXCLUSIVO para jogar o The Deep Horde (Parte 1)",
+      "url": "https://www.youtube.com/watch?v=ht-D4CC7qGQ",
+      "thumbnail": "https://i.ytimg.com/vi/ht-D4CC7qGQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOUzolj_h9htD8g7n5HOcJqmDdLQ",
+      "visualizacoes_texto": "2 visualizações",
+      "visualizacoes": 2,
+      "publicado_texto": "há 2 horas",
+      "duracao": "16:36",
+      "curtidas_texto": "1",
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
       "video_id": "jw9UkcBIIJA",
       "tipo": "video",
       "titulo": "É HOJE QUE PEGO ESSE TOKEN #fortnite ",
@@ -56,7 +71,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jw9UkcBIIJA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDgHvNuzO9-EIEZAjQMJXXswbz5pw",
       "visualizacoes_texto": "60 visualizações",
       "visualizacoes": 60,
-      "publicado_texto": "há 4 dias",
+      "publicado_texto": "há 5 dias",
       "duracao": "17:16",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -71,7 +86,7 @@
       "thumbnail": "https://i.ytimg.com/vi/J7R3jbRiKNg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA9IEjjV13gSmPeLjNileH4Awh5UQ",
       "visualizacoes_texto": "62 visualizações",
       "visualizacoes": 62,
-      "publicado_texto": "há 6 dias",
+      "publicado_texto": "há 7 dias",
       "duracao": "23:01",
       "curtidas_texto": "4",
       "curtidas": 4,
@@ -86,7 +101,7 @@
       "thumbnail": "https://i.ytimg.com/vi/dS7wPFJTgfM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDvk1Dt5LNUj74FaSWgHJZzucjWgg",
       "visualizacoes_texto": "6 visualizações",
       "visualizacoes": 6,
-      "publicado_texto": "há 8 dias",
+      "publicado_texto": "há 9 dias",
       "duracao": "24:55",
       "curtidas_texto": "1",
       "curtidas": 1,
@@ -101,7 +116,7 @@
       "thumbnail": "https://i.ytimg.com/vi/u9cqKmOZxp4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDJonF3zMgIRbDszw60WE3URNcU0Q",
       "visualizacoes_texto": "32 visualizações",
       "visualizacoes": 32,
-      "publicado_texto": "há 10 dias",
+      "publicado_texto": "há 11 dias",
       "duracao": "5:51",
       "curtidas_texto": "1",
       "curtidas": 1,
@@ -116,7 +131,7 @@
       "thumbnail": "https://i.ytimg.com/vi/iIogmqr7Wj8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDNhSSv2VNr4a65qtdpcDREbkf5QQ",
       "visualizacoes_texto": "3 visualizações",
       "visualizacoes": 3,
-      "publicado_texto": "há 11 dias",
+      "publicado_texto": "há 12 dias",
       "duracao": "24:31",
       "curtidas_texto": "1",
       "curtidas": 1,
@@ -131,11 +146,11 @@
       "thumbnail": "https://i.ytimg.com/vi/8-2KBxFIoEE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBgJDNsXTMGsinoi2pKxwf3uPUbCg",
       "visualizacoes_texto": "56 visualizações",
       "visualizacoes": 56,
-      "publicado_texto": "há 13 dias",
+      "publicado_texto": "há 2 semanas",
       "duracao": "11:52",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "comentarios_texto": "0 comentários\nOrdenar por",
+      "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
     {
@@ -150,7 +165,7 @@
       "duracao": "14:36",
       "curtidas_texto": "1",
       "curtidas": 1,
-      "comentarios_texto": "0 comentários",
+      "comentarios_texto": "0 comentários\nOrdenar por",
       "comentarios": 0
     },
     {
@@ -176,23 +191,8 @@
       "thumbnail": "https://i.ytimg.com/vi/jHPLQQb1acQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBr7ZQnVg38UG3ewEMCox1oLCB5sg",
       "visualizacoes_texto": "67 visualizações",
       "visualizacoes": 67,
-      "publicado_texto": "há 2 semanas",
-      "duracao": "17:33",
-      "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
-    },
-    {
-      "video_id": "qN4PTYacOFw",
-      "tipo": "video",
-      "titulo": "enfrentei HADES no SUBMUNDO | God of War 3",
-      "url": "https://www.youtube.com/watch?v=qN4PTYacOFw",
-      "thumbnail": "https://i.ytimg.com/vi/qN4PTYacOFw/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDmccILcC7GarYt45UC1YwSXGt8fQ",
-      "visualizacoes_texto": "21 visualizações",
-      "visualizacoes": 21,
       "publicado_texto": "há 3 semanas",
-      "duracao": "13:36",
+      "duracao": "17:33",
       "curtidas_texto": "1",
       "curtidas": 1,
       "comentarios_texto": "0 comentários",
@@ -208,8 +208,24 @@
       "visualizacoes": 17,
       "curtidas_texto": "1",
       "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 42,
+      "descricao": "🎮 Neste Short, os melhores momentos da minha live de Fortnite em que eu chamo o meu mascote e tento escapar do Boys, que ainda me acerta um tiro. 😂\nQuando a musiquinha toca, já sei que ele está perto... mas dessa vez me distanciei e ele ficou bem longe! 🎵\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Fortnite\n🔴 AO VIVO no domingo às 19h\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #Fortnite #FortniteBR #Gameplay #MelhoresMomentos #BuscaDeBaus #Squad",
+      "tags": [
+        "Fortnite",
+        "Fortnite Battle Royale",
+        "Fortnite Lego",
+        "Fortnite Oscar valioso",
+        "Fortnite baús",
+        "Fortnite gameplay",
+        "PTK",
+        "PTKPlays",
+        "gameplay brasileiro",
+        "melhores momentos",
+        "squad Fortnite",
+        "token Fortnite"
+      ],
+      "publicado_em": "2026-12-04T10:30:27-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "s1-Y5PlZYdk",
@@ -217,12 +233,26 @@
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
       "thumbnail": "https://i.ytimg.com/vi/s1-Y5PlZYdk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCIw8lzJ-xRCdiNudfoP8Ts6YldYw",
-      "visualizacoes_texto": "1.294 visualizações",
-      "visualizacoes": 1294,
+      "visualizacoes_texto": "1,2 mil visualizações",
+      "visualizacoes": 1200,
       "curtidas_texto": "13",
       "curtidas": 13,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 30,
+      "descricao": "🎮 Esse Short tem um trecho da minha live de Fortnite em que eu troco de escopeta porque a primeira demora demais pra atirar, e o Moe pede pra eu ativar o escudinho. ⚔️\n🤣 Quando eu percebo, só depois de pegar, que a frutinha é do One Piece, e falo que faz tempo que não jogo esse jogo, eu começo a rir sozinho. 😂\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Fortnite\n🔴 AO VIVO aos Domingos às 19h!\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #fortnite #fortnitebr #battleroyale #tokenlendario #gameplay #cortes",
+      "tags": [
+        "PTK",
+        "PTKPlays",
+        "battle royale",
+        "fortnite",
+        "fortnite baús",
+        "fortnite br",
+        "fortnite picareta dourada",
+        "fortnite squad aleatório",
+        "fortnite token lendário",
+        "gameplay fortnite"
+      ],
+      "publicado_em": "2026-12-02T13:00:18-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "vjS4IWNiMfo",
@@ -234,8 +264,24 @@
       "visualizacoes": 273,
       "curtidas_texto": "4",
       "curtidas": 4,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 96,
+      "descricao": "🎮 Cortes da minha live de Resident Evil 4 Remake: o Leon apanha de um suplex e a briga com os inimigos vira bagunça logo depois.\n😂 \"Ainda bem que eu corri, peguei distância ali, né?\" depois de tudo, dá pra ver que a fuga foi a melhor decisão! 🔥\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Resident Evil 4 Remake\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #ResidentEvil4 #RE4Remake #Leon #Ashley #BrokenButterfly #JogosDeTerror #Gameplay #Capcom",
+      "tags": [
+        "Ashley Graham",
+        "Broken Butterfly",
+        "Capcom",
+        "Leon Kennedy",
+        "PTK",
+        "PTKPlays",
+        "RE4 Remake",
+        "Resident Evil 4",
+        "Resident Evil 4 Remake",
+        "gameplay português",
+        "jogo de terror",
+        "melhores momentos"
+      ],
+      "publicado_em": "2026-12-01T07:30:00-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "0Xn0xG_kAwU",
@@ -247,8 +293,24 @@
       "visualizacoes": 232,
       "curtidas_texto": "5",
       "curtidas": 5,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 62,
+      "descricao": "🎮 Cortes da minha live de Resident Evil 4 Remake: o Leon mandando um joelhado que quebra o baú, e o tesouro aparece logo ali.\n😂 O Leon chuta tudo e a canela não quebra, o \"osso de ferro\" tá em outro nível! 🔥\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Resident Evil 4 Remake\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #ResidentEvil4 #RE4Remake #Leon #Ashley #BrokenButterfly #JogosDeTerror #Gameplay #Capcom",
+      "tags": [
+        "Ashley Graham",
+        "Broken Butterfly",
+        "Capcom",
+        "Leon Kennedy",
+        "PTK",
+        "PTKPlays",
+        "RE4 Remake",
+        "Resident Evil 4",
+        "Resident Evil 4 Remake",
+        "gameplay português",
+        "jogo de terror",
+        "melhores momentos"
+      ],
+      "publicado_em": "2026-11-30T07:30:37-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "RWpB0eyTKRk",
@@ -260,8 +322,24 @@
       "visualizacoes": 80,
       "curtidas_texto": "5",
       "curtidas": 5,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "duracao_segundos": 57,
+      "descricao": "🔪 Este Short mostra os cortes da minha live de Resident Evil 4 Remake em que eu tento dar um suplex e vejo a faca desgastando no pior momento.\n😅 Eu já reclamo que faca não se recupera no combate, e o Ganado nem espera eu terminar a frase!\n\nChega junto no chat, deixa o like e bora fazer aquela resenha enquanto o PTK pisa fundo! 🔥\n\n🎮 Jogo: Resident Evil 4 Remake\n\n🚀 Segue também nas redes sociais para acompanhar tudo em primeira mão:\n🟢 KICK: https://kick.com/patrickson_plays\n⚫ TikTok: https://www.tiktok.com/@patrickson_plays\n🟣 Twitch: https://www.twitch.tv/patrickson_plays\n🔴 Instagram: https://www.instagram.com/patrickson_plays\n\n👍 Não esquece de deixar o like, se inscrever no canal e ativar o sininho para acompanhar as próximas partes da série!\n\n#PTK #PTKPlays #ResidentEvil4 #RE4Remake #RE4 #Leon #Capcom #PS5 #Gameplay #Survival",
+      "tags": [
+        "Ada Wong",
+        "Gameplay PS5",
+        "Gameplay brasileiro",
+        "Leon Kennedy",
+        "PTK",
+        "PTKPlays",
+        "RE4 Remake",
+        "Resident Evil 4",
+        "Resident Evil 4 Remake",
+        "Suplex",
+        "Survival horror",
+        "Titã"
+      ],
+      "publicado_em": "2026-11-24T07:00:35-08:00",
+      "categoria": "Gaming"
     },
     {
       "video_id": "De4MYBvAshs",
@@ -271,7 +349,7 @@
       "thumbnail": "https://i.ytimg.com/vi/De4MYBvAshs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDXo_SY0-3n4fy47OlW9GGS_FpbCQ",
       "visualizacoes_texto": "35 visualizações",
       "visualizacoes": 35,
-      "publicado_texto": "Transmitido há 1 dia",
+      "publicado_texto": "Transmitido há 2 dias",
       "duracao": "1:22:29",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -286,7 +364,7 @@
       "thumbnail": "https://i.ytimg.com/vi/dSwKSUwfhOE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCrfnmea3tlp3_VXvRrvie5uilhnw",
       "visualizacoes_texto": "106 visualizações",
       "visualizacoes": 106,
-      "publicado_texto": "Transmitido há 1 dia",
+      "publicado_texto": "Transmitido há 2 dias",
       "duracao": "2:00:37",
       "curtidas_texto": "4",
       "curtidas": 4,
@@ -299,9 +377,9 @@
       "titulo": "🔴A HORDA NÃO PARA! Conhecendo The Deep Horde AO VIVO",
       "url": "https://www.youtube.com/watch?v=JrTwuypG9z4",
       "thumbnail": "https://i.ytimg.com/vi/JrTwuypG9z4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCYcR98nUjayY09q4ES9f7QZoEtcA",
-      "visualizacoes_texto": "78 visualizações",
-      "visualizacoes": 78,
-      "publicado_texto": "Transmitido há 1 dia",
+      "visualizacoes_texto": "79 visualizações",
+      "visualizacoes": 79,
+      "publicado_texto": "Transmitido há 2 dias",
       "duracao": "1:04:50",
       "curtidas_texto": "9",
       "curtidas": 9,
@@ -377,8 +455,8 @@
       "playlist_id": "PLn1eC3WaPHoake4hdHsP5k6Bpaf-w1fWh",
       "titulo": "PEAK",
       "url": "https://www.youtube.com/playlist?list=PLn1eC3WaPHoake4hdHsP5k6Bpaf-w1fWh",
-      "videos_texto": "2 vídeos",
-      "total_videos": 2
+      "videos_texto": "3 vídeos",
+      "total_videos": 3
     },
     {
       "playlist_id": "PLn1eC3WaPHoaTA7JTQaARqKAsZ5gGzpQ1",
@@ -490,41 +568,41 @@
     "por_tipo": {
       "video": {
         "quantidade": 10,
-        "visualizacoes_soma": 363,
+        "visualizacoes_soma": 344,
         "curtidas_soma": 16,
         "comentarios_soma": 0,
-        "visualizacoes_media": 36.3,
-        "taxa_engajamento_pct": 4.41
+        "visualizacoes_media": 34.4,
+        "taxa_engajamento_pct": 4.65
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 1896,
+        "visualizacoes_soma": 1802,
         "curtidas_soma": 28,
         "comentarios_soma": 0,
-        "visualizacoes_media": 379.2,
-        "taxa_engajamento_pct": 1.48
+        "visualizacoes_media": 360.4,
+        "taxa_engajamento_pct": 1.55
       },
       "live": {
         "quantidade": 3,
-        "visualizacoes_soma": 219,
+        "visualizacoes_soma": 220,
         "curtidas_soma": 15,
         "comentarios_soma": 0,
-        "visualizacoes_media": 73.0,
-        "taxa_engajamento_pct": 6.85
+        "visualizacoes_media": 73.3,
+        "taxa_engajamento_pct": 6.82
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 2478,
+    "visualizacoes_soma": 2366,
     "curtidas_soma": 59,
     "comentarios_soma": 0,
-    "visualizacoes_media": 137.7,
+    "visualizacoes_media": 131.4,
     "curtidas_media": 3.3,
     "comentarios_media": 0.0,
-    "taxa_engajamento_pct": 2.38,
+    "taxa_engajamento_pct": 2.49,
     "video_mais_visto": {
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
-      "visualizacoes": 1294
+      "visualizacoes": 1200
     },
     "video_mais_curtido": {
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
@@ -532,12 +610,18 @@
       "curtidas": 13
     }
   },
-  "avisos": [],
+  "avisos": [
+    "Contagem de comentários não carregou a tempo no vídeo vocWrOI4Y48.",
+    "Contagem de comentários não carregou a tempo no vídeo s1-Y5PlZYdk.",
+    "Contagem de comentários não carregou a tempo no vídeo vjS4IWNiMfo.",
+    "Contagem de comentários não carregou a tempo no vídeo 0Xn0xG_kAwU.",
+    "Contagem de comentários não carregou a tempo no vídeo RWpB0eyTKRk."
+  ],
   "tendencia": {
     "atual": {
       "inscritos": 144,
-      "total_videos": 278,
-      "visualizacoes_totais": 47272
+      "total_videos": 279,
+      "visualizacoes_totais": 47283
     },
     "comparacoes": [
       {
@@ -546,8 +630,8 @@
         "dias": 2,
         "deltas": {
           "inscritos": 0,
-          "total_videos": 2,
-          "visualizacoes_totais": 234
+          "total_videos": 3,
+          "visualizacoes_totais": 245
         }
       },
       {
@@ -556,8 +640,8 @@
         "dias": 7,
         "deltas": {
           "inscritos": 3,
-          "total_videos": 9,
-          "visualizacoes_totais": 2163
+          "total_videos": 10,
+          "visualizacoes_totais": 2174
         }
       },
       {
@@ -566,8 +650,8 @@
         "dias": 30,
         "deltas": {
           "inscritos": 14,
-          "total_videos": 29,
-          "visualizacoes_totais": 4439
+          "total_videos": 30,
+          "visualizacoes_totais": 4450
         }
       }
     ]
@@ -592,8 +676,8 @@
       {
         "video_id": "JrTwuypG9z4",
         "titulo": "🔴A HORDA NÃO PARA! Conhecendo The Deep Horde AO VIVO",
-        "visualizacoes": 78,
-        "delta_visualizacoes": 11,
+        "visualizacoes": 79,
+        "delta_visualizacoes": 12,
         "delta_curtidas": 0
       },
       {
@@ -611,10 +695,18 @@
         "delta_curtidas": 0
       }
     ],
-    "novos": []
+    "novos": [
+      {
+        "video_id": "ht-D4CC7qGQ",
+        "titulo": "tive ACESSO EXCLUSIVO para jogar o The Deep Horde (Parte 1)",
+        "visualizacoes": 2
+      }
+    ]
   },
   "diagnostico": {
-    "ok": true,
-    "problemas": []
+    "ok": false,
+    "problemas": [
+      "A coleta registrou 5 aviso(s) — veja a seção de avisos."
+    ]
   }
 }
