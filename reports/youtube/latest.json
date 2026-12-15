@@ -1,14 +1,10 @@
 {
-  "gerado_em": "2026-12-14T05:50:23.413732+00:00",
-  "gerado_em_local": "14/12/2026 02:50:23",
+  "gerado_em": "2026-12-15T12:09:00.557596+00:00",
+  "gerado_em_local": "15/12/2026 09:09:00",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
     "handle": "@patrickson_plays",
-    "inscritos_texto": "147 inscritos",
-    "inscritos": 147,
-    "videos_texto": "283 vídeos",
-    "total_videos": 283,
     "avatar_url": "https://yt3.googleusercontent.com/b2ZUlz1f8YCGHxVC8xFRl9OGkhbr8MV9EJ8zHJXWpM9d6CTzPFwIfHjMchiFW9YpqApeKw04lPo=s160-c-k-c0x00ffffff-no-rj",
     "banner_url": "https://yt3.googleusercontent.com/W6ChJKxvDZcmuub2CihQqJFhoCDBXoV5rxOPw8OEH0w33X0Xb4c2dQNWK1IoEIEbHenpQC8D=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
     "descricao": "🎮 Eaaeee! Seja bem-vindo(a)!  Me chamo PTKzin 😎\nJogo há anos e sou viciado em jogos do gênero Metroidvania e Terror 💀🔥\nAqui você verá as minhas melhores gameplays, momentos insanos e aquela zueira que não pode faltar 😂\nEntão senta aí, pega a pipoca e vem acompanhar minhas aventuras!🎮",
@@ -17,8 +13,12 @@
     "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB0Xu_75SQQIHVjaTmGBYuQ",
     "palavras_chave": "gameplay tiro games \"rocket league\" \"call of duty\" \"black ops\" battlefield \"left for dead\" Fortnite \"gameplay de fortnite\" live \"elden ring\" \"elden ring nightreign\" nightreign \"dark souls\" jogos \"left for dead 2\" patrickson_plays ptk_joga PTK_Joga alanzoka \"pc gamer\" terror \"ptk joga\" \"PTK joga\" \"patrickson plays\" patricksonplays silksong \"jogando silksong\" \"hollow knight\" hollowknight ptk patrickson plays PTK ptkjoga PTKjoga",
     "pais": "Brasil",
-    "visualizacoes_texto": "47.775 visualizações",
-    "visualizacoes_totais": 47775,
+    "inscritos_texto": "147 inscritos",
+    "inscritos": 147,
+    "videos_texto": "285 vídeos",
+    "total_videos": 285,
+    "visualizacoes_texto": "47.905 visualizações",
+    "visualizacoes_totais": 47905,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -49,40 +49,59 @@
   },
   "videos": [
     {
+      "video_id": "MPLWTzqLHmU",
+      "tipo": "video",
+      "titulo": "Derrotando o infinito supremo e ganhando a picareta de PRÊMIO 🎉",
+      "url": "https://www.youtube.com/watch?v=MPLWTzqLHmU",
+      "thumbnail": "https://i.ytimg.com/vi/MPLWTzqLHmU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCKLggdkGGODqBCDgqAE=&rs=AOn4CLCrAA73mx3PaK_nRBAT3hHTUuAs9A",
+      "visualizacoes_texto": "22 visualizações",
+      "visualizacoes": 22,
+      "publicado_texto": "há 12 horas",
+      "duracao": "12:35",
+      "curtidas_texto": "1",
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
       "video_id": "LZQ4isE188g",
       "tipo": "video",
       "titulo": "meu PRIMEIRO INFINITO no FORTNITE",
       "url": "https://www.youtube.com/watch?v=LZQ4isE188g",
-      "thumbnail": "https://i.ytimg.com/vi/LZQ4isE188g/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBF75Nd-JeizZr4h3o16CJapebebA",
+      "thumbnail": "https://i.ytimg.com/vi/LZQ4isE188g/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCIbZ69gGGODqBCDgqAE=&rs=AOn4CLCBsS6_LT82R_afNRf_lJ-ioa7FhA",
       "visualizacoes_texto": "51 visualizações",
       "visualizacoes": 51,
-      "publicado_texto": "há 3 dias",
+      "publicado_texto": "há 4 dias",
       "duracao": "8:35",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "ht-D4CC7qGQ",
       "tipo": "video",
       "titulo": "tive ACESSO EXCLUSIVO para jogar o The Deep Horde (Parte 1)",
       "url": "https://www.youtube.com/watch?v=ht-D4CC7qGQ",
-      "thumbnail": "https://i.ytimg.com/vi/ht-D4CC7qGQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOUzolj_h9htD8g7n5HOcJqmDdLQ",
+      "thumbnail": "https://i.ytimg.com/vi/ht-D4CC7qGQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCJeD4tgGGODqBCDgqAE=&rs=AOn4CLCQWA0v7_3JHxcfZPUrfF06apFkMw",
       "visualizacoes_texto": "19 visualizações",
       "visualizacoes": 19,
-      "publicado_texto": "há 5 dias",
+      "publicado_texto": "há 6 dias",
       "duracao": "16:36",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "jw9UkcBIIJA",
       "tipo": "video",
       "titulo": "É HOJE QUE PEGO ESSE TOKEN #fortnite ",
       "url": "https://www.youtube.com/watch?v=jw9UkcBIIJA",
-      "thumbnail": "https://i.ytimg.com/vi/jw9UkcBIIJA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDgHvNuzO9-EIEZAjQMJXXswbz5pw",
+      "thumbnail": "https://i.ytimg.com/vi/jw9UkcBIIJA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCNOax9gGGODqBCDgqAE=&rs=AOn4CLAW__knC6K0Y6zwqRSJ5UxbGlk9YA",
       "visualizacoes_texto": "60 visualizações",
       "visualizacoes": 60,
-      "publicado_texto": "há 10 dias",
+      "publicado_texto": "há 11 dias",
       "duracao": "17:16",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -94,10 +113,10 @@
       "tipo": "video",
       "titulo": "A CAÇADA AO TOKEN NO FORTNITE!",
       "url": "https://www.youtube.com/watch?v=J7R3jbRiKNg",
-      "thumbnail": "https://i.ytimg.com/vi/J7R3jbRiKNg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA9IEjjV13gSmPeLjNileH4Awh5UQ",
-      "visualizacoes_texto": "62 visualizações",
-      "visualizacoes": 62,
-      "publicado_texto": "há 12 dias",
+      "thumbnail": "https://i.ytimg.com/vi/J7R3jbRiKNg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCLLCutgGGODqBCDgqAE=&rs=AOn4CLDvSzzNl2Ejx-Yt85UXjt9mHEK3wg",
+      "visualizacoes_texto": "64 visualizações",
+      "visualizacoes": 64,
+      "publicado_texto": "há 13 dias",
       "duracao": "23:01",
       "curtidas_texto": "4",
       "curtidas": 4,
@@ -109,7 +128,7 @@
       "tipo": "video",
       "titulo": "jogando com a ASHLEY | Resident Evil 4 remake | Parte 16",
       "url": "https://www.youtube.com/watch?v=dS7wPFJTgfM",
-      "thumbnail": "https://i.ytimg.com/vi/dS7wPFJTgfM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDvk1Dt5LNUj74FaSWgHJZzucjWgg",
+      "thumbnail": "https://i.ytimg.com/vi/dS7wPFJTgfM/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCJKWqdgGGODqBCDgqAE=&rs=AOn4CLCGULH5-e_3uLil8hBzSlCsq46SzA",
       "visualizacoes_texto": "6 visualizações",
       "visualizacoes": 6,
       "publicado_texto": "há 2 semanas",
@@ -124,35 +143,39 @@
       "tipo": "video",
       "titulo": "lutei contra as ARMADURAS | RE4 REMAKE | Parte 15",
       "url": "https://www.youtube.com/watch?v=u9cqKmOZxp4",
-      "thumbnail": "https://i.ytimg.com/vi/u9cqKmOZxp4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDJonF3zMgIRbDszw60WE3URNcU0Q",
+      "thumbnail": "https://i.ytimg.com/vi/u9cqKmOZxp4/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCPSwntgGGODqBCDgqAE=&rs=AOn4CLDomKQe4Kwd5-mliID2j-AXxFhl2Q",
       "visualizacoes_texto": "32 visualizações",
       "visualizacoes": 32,
       "publicado_texto": "há 2 semanas",
       "duracao": "5:51",
       "curtidas_texto": "1",
-      "curtidas": 1
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "iIogmqr7Wj8",
       "tipo": "video",
       "titulo": "interrompi a CEITA DOS ZUMBIS do CASTELO | Parte 14",
       "url": "https://www.youtube.com/watch?v=iIogmqr7Wj8",
-      "thumbnail": "https://i.ytimg.com/vi/iIogmqr7Wj8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDNhSSv2VNr4a65qtdpcDREbkf5QQ",
+      "thumbnail": "https://i.ytimg.com/vi/iIogmqr7Wj8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCP6ontgGGODqBCDgqAE=&rs=AOn4CLBfS3YdloD5YqopOtSBHqS3qXnIBw",
       "visualizacoes_texto": "3 visualizações",
       "visualizacoes": 3,
       "publicado_texto": "há 2 semanas",
       "duracao": "24:31",
       "curtidas_texto": "1",
-      "curtidas": 1
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "8-2KBxFIoEE",
       "tipo": "video",
       "titulo": "o TEMIDO LABIRINTO do castelo | RE4 remake | Parte 13",
       "url": "https://www.youtube.com/watch?v=8-2KBxFIoEE",
-      "thumbnail": "https://i.ytimg.com/vi/8-2KBxFIoEE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBgJDNsXTMGsinoi2pKxwf3uPUbCg",
-      "visualizacoes_texto": "56 visualizações",
-      "visualizacoes": 56,
+      "thumbnail": "https://i.ytimg.com/vi/8-2KBxFIoEE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCJTYl9gGGODqBCDgqAE=&rs=AOn4CLBu4WkdNw7aKOQpJHYQ3WqGdfKCBw",
+      "visualizacoes_texto": "57 visualizações",
+      "visualizacoes": 57,
       "publicado_texto": "há 2 semanas",
       "duracao": "11:52",
       "curtidas_texto": "2",
@@ -165,26 +188,13 @@
       "tipo": "video",
       "titulo": "essa PARTE do CASTELO está COMPLICADAAAA | RE4 REMAKE | Parte 11",
       "url": "https://www.youtube.com/watch?v=okE-BHHgI-U",
-      "thumbnail": "https://i.ytimg.com/vi/okE-BHHgI-U/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBciKdxx86sMRWutfJwYt_ZjqKCrg",
-      "visualizacoes_texto": "7 visualizações",
-      "visualizacoes": 7,
+      "thumbnail": "https://i.ytimg.com/vi/okE-BHHgI-U/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCMvqhtgGGODqBCDgqAE=&rs=AOn4CLDLMefZbY5NEFGpdkzDcN2K_b6OOw",
+      "visualizacoes_texto": "8 visualizações",
+      "visualizacoes": 8,
       "publicado_texto": "há 3 semanas",
       "duracao": "14:36",
       "curtidas_texto": "1",
-      "curtidas": 1
-    },
-    {
-      "video_id": "eIupC7l_GN8",
-      "tipo": "video",
-      "titulo": "Titã Bestial no RE4 REMAKE? 😱 | Parte 11",
-      "url": "https://www.youtube.com/watch?v=eIupC7l_GN8",
-      "thumbnail": "https://i.ytimg.com/vi/eIupC7l_GN8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDqJt46Ugb1U28Tb5KYaHDzEmp7hQ",
-      "visualizacoes_texto": "49 visualizações",
-      "visualizacoes": 49,
-      "publicado_texto": "há 3 semanas",
-      "duracao": "11:41",
-      "curtidas_texto": "2",
-      "curtidas": 2,
+      "curtidas": 1,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -193,22 +203,22 @@
       "tipo": "short",
       "titulo": "Fortnite em primeira pessoa está ótimo  😱 #shorts",
       "url": "https://www.youtube.com/watch?v=0mCM0jwtL3E",
-      "thumbnail": "https://i.ytimg.com/vi/0mCM0jwtL3E/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCcpBdzU6w2gFt0dyUqSVUNCqV7QQ",
-      "curtidas_texto": "5",
-      "curtidas": 5,
-      "visualizacoes_texto": "433 visualizações",
-      "visualizacoes": 433
+      "thumbnail": "https://i.ytimg.com/vi/0mCM0jwtL3E/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAaLzl_8DDgiBn_fYBhjg6gQg4KgB&rs=AOn4CLD0THTRRPMNlrxwPYJ8AuFyMlRnVw",
+      "curtidas_texto": "7",
+      "curtidas": 7,
+      "visualizacoes_texto": "474 visualizações",
+      "visualizacoes": 474
     },
     {
       "video_id": "AUKta6ZfRAA",
       "tipo": "short",
       "titulo": "que JOGO MARAVILHOSO #shorts",
       "url": "https://www.youtube.com/watch?v=AUKta6ZfRAA",
-      "thumbnail": "https://i.ytimg.com/vi/AUKta6ZfRAA/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCAB7YDKdW2j6vdLF4wInAJiOP86g",
+      "thumbnail": "https://i.ytimg.com/vi/AUKta6ZfRAA/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAaLzl_8DDgjynefYBhjg6gQg4KgB&rs=AOn4CLCql7MuhYNy3hxsPLpzRwuJoR3k0g",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "visualizacoes_texto": "36 visualizações",
-      "visualizacoes": 36,
+      "visualizacoes_texto": "38 visualizações",
+      "visualizacoes": 38,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -217,7 +227,7 @@
       "tipo": "short",
       "titulo": "Nada do token 😭😭🥺    #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=vocWrOI4Y48",
-      "thumbnail": "https://i.ytimg.com/vi/vocWrOI4Y48/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDL4XYjOOM8poVskm4iHAcfwofz1A",
+      "thumbnail": "https://i.ytimg.com/vi/vocWrOI4Y48/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAaLzl_8DDgiW9MvYBhjg6gQg4KgB&rs=AOn4CLBigJ2BvERNTdUZZle8h1MDaMoCgA",
       "curtidas_texto": "1",
       "curtidas": 1,
       "visualizacoes_texto": "18 visualizações",
@@ -230,7 +240,7 @@
       "tipo": "short",
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
-      "thumbnail": "https://i.ytimg.com/vi/s1-Y5PlZYdk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCIw8lzJ-xRCdiNudfoP8Ts6YldYw",
+      "thumbnail": "https://i.ytimg.com/vi/s1-Y5PlZYdk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAaLzl_8DDgiZ68HYBhjg6gQg4KgB&rs=AOn4CLCk52IFU_aYGmLDKnKU6lEiJs_P8A",
       "curtidas_texto": "13",
       "curtidas": 13,
       "visualizacoes_texto": "1.295 visualizações",
@@ -256,13 +266,13 @@
       "tipo": "live",
       "titulo": "🔴 Voltei pro Fortnite Infinito! Será que hoje sai a vitória?",
       "url": "https://www.youtube.com/watch?v=Hna3uoyhybk",
-      "thumbnail": "https://i.ytimg.com/vi/Hna3uoyhybk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCqtkdRlTwKI7a_5p5Oyx0vANF6gw",
-      "visualizacoes_texto": "9 visualizações",
-      "visualizacoes": 9,
-      "publicado_texto": "Transmitido há 5 horas",
-      "duracao": "1:17:02",
-      "curtidas_texto": "1",
-      "curtidas": 1,
+      "thumbnail": "https://i.ytimg.com/vi/Hna3uoyhybk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCK_Q_NgGGODqBCDgqAE=&rs=AOn4CLANNK4qXRy3iB1NFCXEYKDa-Ht2Hw",
+      "visualizacoes_texto": "16 visualizações",
+      "visualizacoes": 16,
+      "publicado_texto": "Transmitido há 1 dia",
+      "duracao": "1:17:09",
+      "curtidas_texto": "2",
+      "curtidas": 2,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -271,11 +281,11 @@
       "tipo": "live",
       "titulo": "🔴GUERRA TOTAL EM ALBION ONLINE! ⚔️ PTK AO VIVO",
       "url": "https://www.youtube.com/watch?v=lR3hemIqWwQ",
-      "thumbnail": "https://i.ytimg.com/vi/lR3hemIqWwQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBi29IcrnG4Vb7Ijbk5GK2if21W8A",
-      "visualizacoes_texto": "56 visualizações",
-      "visualizacoes": 56,
-      "publicado_texto": "Transmitido há 6 horas",
-      "duracao": "1:18:48",
+      "thumbnail": "https://i.ytimg.com/vi/lR3hemIqWwQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCKWl_NgGGODqBCDgqAE=&rs=AOn4CLAEHswnTsfEfW8kM1WaE7_eiW9i-Q",
+      "visualizacoes_texto": "82 visualizações",
+      "visualizacoes": 82,
+      "publicado_texto": "Transmitido há 1 dia",
+      "duracao": "1:18:51",
       "curtidas_texto": "5",
       "curtidas": 5,
       "comentarios_texto": "0 comentários",
@@ -286,15 +296,15 @@
       "tipo": "live",
       "titulo": "🔴SALAZAR ME JOGOU NO ESGOTO… O QUE TEM AQUI EMBAIXO?! 😨 | Resident Evil 4 Remake",
       "url": "https://www.youtube.com/watch?v=De4MYBvAshs",
-      "thumbnail": "https://i.ytimg.com/vi/De4MYBvAshs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDXo_SY0-3n4fy47OlW9GGS_FpbCQ",
-      "visualizacoes_texto": "39 visualizações",
-      "visualizacoes": 39,
-      "publicado_texto": "Transmitido há 7 dias",
+      "thumbnail": "https://i.ytimg.com/vi/De4MYBvAshs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUABovOX_wMOCMy919gGGODqBCDgqAE=&rs=AOn4CLBpBRn_wloWTewg39xOUKzUVmXl3A",
+      "visualizacoes_texto": "44 visualizações",
+      "visualizacoes": 44,
+      "publicado_texto": "Transmitido há 8 dias",
       "duracao": "1:22:29",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "comentarios_texto": "1 comentário",
-      "comentarios": 1
+      "comentarios_texto": "3 comentários",
+      "comentarios": 3
     }
   ],
   "playlists": [
@@ -478,37 +488,37 @@
     "por_tipo": {
       "video": {
         "quantidade": 10,
-        "visualizacoes_soma": 345,
-        "curtidas_soma": 18,
+        "visualizacoes_soma": 322,
+        "curtidas_soma": 17,
         "comentarios_soma": 0,
-        "visualizacoes_media": 34.5,
-        "taxa_engajamento_pct": 5.22
+        "visualizacoes_media": 32.2,
+        "taxa_engajamento_pct": 5.28
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 2055,
-        "curtidas_soma": 25,
+        "visualizacoes_soma": 2098,
+        "curtidas_soma": 27,
         "comentarios_soma": 0,
-        "visualizacoes_media": 411.0,
-        "taxa_engajamento_pct": 1.22
+        "visualizacoes_media": 419.6,
+        "taxa_engajamento_pct": 1.29
       },
       "live": {
         "quantidade": 3,
-        "visualizacoes_soma": 104,
-        "curtidas_soma": 8,
-        "comentarios_soma": 1,
-        "visualizacoes_media": 34.7,
-        "taxa_engajamento_pct": 8.65
+        "visualizacoes_soma": 142,
+        "curtidas_soma": 9,
+        "comentarios_soma": 3,
+        "visualizacoes_media": 47.3,
+        "taxa_engajamento_pct": 8.45
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 2504,
-    "curtidas_soma": 51,
-    "comentarios_soma": 1,
-    "visualizacoes_media": 139.1,
-    "curtidas_media": 2.8,
-    "comentarios_media": 0.1,
-    "taxa_engajamento_pct": 2.08,
+    "visualizacoes_soma": 2562,
+    "curtidas_soma": 53,
+    "comentarios_soma": 3,
+    "visualizacoes_media": 142.3,
+    "curtidas_media": 2.9,
+    "comentarios_media": 0.2,
+    "taxa_engajamento_pct": 2.19,
     "video_mais_visto": {
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
@@ -521,101 +531,98 @@
     }
   },
   "avisos": [
-    "Contagem de comentários não carregou a tempo no vídeo LZQ4isE188g.",
-    "Contagem de comentários não carregou a tempo no vídeo ht-D4CC7qGQ.",
-    "Contagem de comentários não carregou a tempo no vídeo u9cqKmOZxp4.",
-    "Contagem de comentários não carregou a tempo no vídeo iIogmqr7Wj8.",
-    "Contagem de comentários não carregou a tempo no vídeo okE-BHHgI-U.",
     "Contagem de comentários não carregou a tempo no vídeo 0mCM0jwtL3E."
   ],
   "tendencia": {
     "atual": {
       "inscritos": 147,
-      "total_videos": 283,
-      "visualizacoes_totais": 47775
+      "total_videos": 285,
+      "visualizacoes_totais": 47905
     },
     "comparacoes": [
       {
         "janela": "1 dia",
-        "data": "2026-12-13",
+        "data": "2026-12-14",
         "dias": 1,
         "deltas": {
-          "inscritos": 3,
-          "total_videos": 1,
-          "visualizacoes_totais": 455
+          "inscritos": 0,
+          "total_videos": 2,
+          "visualizacoes_totais": 130
         }
       },
       {
         "janela": "7 dias",
-        "data": "2026-12-06",
-        "dias": 8,
+        "data": "2026-12-08",
+        "dias": 7,
         "deltas": {
           "inscritos": 3,
-          "total_videos": 7,
-          "visualizacoes_totais": 737
+          "total_videos": 6,
+          "visualizacoes_totais": 622
         }
       },
       {
         "janela": "30 dias",
-        "data": "2026-11-14",
+        "data": "2026-11-15",
         "dias": 30,
         "deltas": {
           "inscritos": 14,
-          "total_videos": 30,
-          "visualizacoes_totais": 4621
+          "total_videos": 32,
+          "visualizacoes_totais": 4749
         }
       }
     ]
   },
   "crescimento_videos": {
-    "referencia": "2026-12-13",
+    "referencia": "2026-12-14",
     "destaques": [
       {
         "video_id": "0mCM0jwtL3E",
         "titulo": "Fortnite em primeira pessoa está ótimo  😱 #shorts",
-        "visualizacoes": 433,
-        "delta_visualizacoes": 117,
+        "visualizacoes": 474,
+        "delta_visualizacoes": 41,
+        "delta_curtidas": 2
+      },
+      {
+        "video_id": "lR3hemIqWwQ",
+        "titulo": "🔴GUERRA TOTAL EM ALBION ONLINE! ⚔️ PTK AO VIVO",
+        "visualizacoes": 82,
+        "delta_visualizacoes": 26,
         "delta_curtidas": 0
       },
       {
-        "video_id": "LZQ4isE188g",
-        "titulo": "meu PRIMEIRO INFINITO no FORTNITE",
-        "visualizacoes": 51,
-        "delta_visualizacoes": 12,
-        "delta_curtidas": 0
+        "video_id": "Hna3uoyhybk",
+        "titulo": "🔴 Voltei pro Fortnite Infinito! Será que hoje sai a vitória?",
+        "visualizacoes": 16,
+        "delta_visualizacoes": 7,
+        "delta_curtidas": 1
       },
       {
         "video_id": "De4MYBvAshs",
         "titulo": "🔴SALAZAR ME JOGOU NO ESGOTO… O QUE TEM AQUI EMBAIXO?! 😨 | Resident Evil 4 Remake",
-        "visualizacoes": 39,
-        "delta_visualizacoes": 1,
+        "visualizacoes": 44,
+        "delta_visualizacoes": 5,
         "delta_curtidas": 0
       },
       {
-        "video_id": "vocWrOI4Y48",
-        "titulo": "Nada do token 😭😭🥺    #shorts #fortniteclips",
-        "visualizacoes": 18,
-        "delta_visualizacoes": 1,
+        "video_id": "AUKta6ZfRAA",
+        "titulo": "que JOGO MARAVILHOSO #shorts",
+        "visualizacoes": 38,
+        "delta_visualizacoes": 2,
         "delta_curtidas": 0
       }
     ],
     "novos": [
       {
-        "video_id": "Hna3uoyhybk",
-        "titulo": "🔴 Voltei pro Fortnite Infinito! Será que hoje sai a vitória?",
-        "visualizacoes": 9
-      },
-      {
-        "video_id": "lR3hemIqWwQ",
-        "titulo": "🔴GUERRA TOTAL EM ALBION ONLINE! ⚔️ PTK AO VIVO",
-        "visualizacoes": 56
+        "video_id": "MPLWTzqLHmU",
+        "titulo": "Derrotando o infinito supremo e ganhando a picareta de PRÊMIO 🎉",
+        "visualizacoes": 22
       }
     ]
   },
   "diagnostico": {
     "ok": false,
     "problemas": [
-      "A coleta registrou 6 aviso(s) — veja a seção de avisos."
+      "A coleta registrou 1 aviso(s) — veja a seção de avisos."
     ]
   }
 }
