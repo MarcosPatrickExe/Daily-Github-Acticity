@@ -1,14 +1,10 @@
 {
-  "gerado_em": "2026-12-16T07:26:41.467436+00:00",
-  "gerado_em_local": "16/12/2026 04:26:41",
+  "gerado_em": "2026-12-16T22:44:00.454990+00:00",
+  "gerado_em_local": "16/12/2026 19:44:00",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
     "handle": "@patrickson_plays",
-    "inscritos_texto": "147 inscritos",
-    "inscritos": 147,
-    "videos_texto": "286 vídeos",
-    "total_videos": 286,
     "avatar_url": "https://yt3.googleusercontent.com/b2ZUlz1f8YCGHxVC8xFRl9OGkhbr8MV9EJ8zHJXWpM9d6CTzPFwIfHjMchiFW9YpqApeKw04lPo=s160-c-k-c0x00ffffff-no-rj",
     "banner_url": "https://yt3.googleusercontent.com/W6ChJKxvDZcmuub2CihQqJFhoCDBXoV5rxOPw8OEH0w33X0Xb4c2dQNWK1IoEIEbHenpQC8D=w2560-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj",
     "descricao": "🎮 Eaaeee! Seja bem-vindo(a)!  Me chamo PTKzin 😎\nJogo há anos e sou viciado em jogos do gênero Metroidvania e Terror 💀🔥\nAqui você verá as minhas melhores gameplays, momentos insanos e aquela zueira que não pode faltar 😂\nEntão senta aí, pega a pipoca e vem acompanhar minhas aventuras!🎮",
@@ -17,8 +13,12 @@
     "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB0Xu_75SQQIHVjaTmGBYuQ",
     "palavras_chave": "gameplay tiro games \"rocket league\" \"call of duty\" \"black ops\" battlefield \"left for dead\" Fortnite \"gameplay de fortnite\" live \"elden ring\" \"elden ring nightreign\" nightreign \"dark souls\" jogos \"left for dead 2\" patrickson_plays ptk_joga PTK_Joga alanzoka \"pc gamer\" terror \"ptk joga\" \"PTK joga\" \"patrickson plays\" patricksonplays silksong \"jogando silksong\" \"hollow knight\" hollowknight ptk patrickson plays PTK ptkjoga PTKjoga",
     "pais": "Brasil",
-    "visualizacoes_texto": "48.041 visualizações",
-    "visualizacoes_totais": 48041,
+    "inscritos_texto": "147 inscritos",
+    "inscritos": 147,
+    "videos_texto": "287 vídeos",
+    "total_videos": 287,
+    "visualizacoes_texto": "48.100 visualizações",
+    "visualizacoes_totais": 48100,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -49,13 +49,27 @@
   },
   "videos": [
     {
+      "video_id": "gi2r5tP509Y",
+      "tipo": "video",
+      "titulo": "ESSE JOGO É UM CAOS!",
+      "url": "https://www.youtube.com/watch?v=gi2r5tP509Y",
+      "thumbnail": "https://i.ytimg.com/vi/gi2r5tP509Y/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAEzLmRv9Fy5znP2sms1V_bApvtMQ",
+      "visualizacoes_texto": "0 visualização",
+      "visualizacoes": 0,
+      "publicado_texto": "há 13 minutos",
+      "duracao": "28:18",
+      "curtidas_texto": "0",
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
       "video_id": "MPLWTzqLHmU",
       "tipo": "video",
       "titulo": "Derrotando o infinito supremo e ganhando a picareta de PRÊMIO 🎉",
       "url": "https://www.youtube.com/watch?v=MPLWTzqLHmU",
       "thumbnail": "https://i.ytimg.com/vi/MPLWTzqLHmU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBan8kMJuOxHSQKnZjA4i3-am0OPw",
-      "visualizacoes_texto": "65 visualizações",
-      "visualizacoes": 65,
+      "visualizacoes_texto": "73 visualizações",
+      "visualizacoes": 73,
       "publicado_texto": "há 1 dia",
       "duracao": "12:35",
       "curtidas_texto": "2",
@@ -71,7 +85,7 @@
       "thumbnail": "https://i.ytimg.com/vi/LZQ4isE188g/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBF75Nd-JeizZr4h3o16CJapebebA",
       "visualizacoes_texto": "51 visualizações",
       "visualizacoes": 51,
-      "publicado_texto": "há 5 dias",
+      "publicado_texto": "há 6 dias",
       "duracao": "8:35",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -101,7 +115,7 @@
       "thumbnail": "https://i.ytimg.com/vi/jw9UkcBIIJA/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDgHvNuzO9-EIEZAjQMJXXswbz5pw",
       "visualizacoes_texto": "60 visualizações",
       "visualizacoes": 60,
-      "publicado_texto": "há 12 dias",
+      "publicado_texto": "há 13 dias",
       "duracao": "17:16",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -184,21 +198,6 @@
       "comentarios": 0
     },
     {
-      "video_id": "okE-BHHgI-U",
-      "tipo": "video",
-      "titulo": "essa PARTE do CASTELO está COMPLICADAAAA | RE4 REMAKE | Parte 11",
-      "url": "https://www.youtube.com/watch?v=okE-BHHgI-U",
-      "thumbnail": "https://i.ytimg.com/vi/okE-BHHgI-U/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBciKdxx86sMRWutfJwYt_ZjqKCrg",
-      "visualizacoes_texto": "8 visualizações",
-      "visualizacoes": 8,
-      "publicado_texto": "há 3 semanas",
-      "duracao": "14:36",
-      "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
-    },
-    {
       "video_id": "pkDQpK_IvPA",
       "tipo": "short",
       "titulo": "Como PERDI essa KILL??? 😱",
@@ -206,8 +205,8 @@
       "thumbnail": "https://i.ytimg.com/vi/pkDQpK_IvPA/oar2.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCDugF0rRaMtJmmFL_yqL1Xl8fWiA",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "visualizacoes_texto": "72 visualizações",
-      "visualizacoes": 72,
+      "visualizacoes_texto": "118 visualizações",
+      "visualizacoes": 118,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -269,8 +268,8 @@
       "titulo": "🔴 Voltei pro Fortnite Infinito! Será que hoje sai a vitória?",
       "url": "https://www.youtube.com/watch?v=Hna3uoyhybk",
       "thumbnail": "https://i.ytimg.com/vi/Hna3uoyhybk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCqtkdRlTwKI7a_5p5Oyx0vANF6gw",
-      "visualizacoes_texto": "18 visualizações",
-      "visualizacoes": 18,
+      "visualizacoes_texto": "21 visualizações",
+      "visualizacoes": 21,
       "publicado_texto": "Transmitido há 2 dias",
       "duracao": "1:17:09",
       "curtidas_texto": "2",
@@ -284,13 +283,13 @@
       "titulo": "🔴GUERRA TOTAL EM ALBION ONLINE! ⚔️ PTK AO VIVO",
       "url": "https://www.youtube.com/watch?v=lR3hemIqWwQ",
       "thumbnail": "https://i.ytimg.com/vi/lR3hemIqWwQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBi29IcrnG4Vb7Ijbk5GK2if21W8A",
-      "visualizacoes_texto": "88 visualizações",
-      "visualizacoes": 88,
+      "visualizacoes_texto": "92 visualizações",
+      "visualizacoes": 92,
       "publicado_texto": "Transmitido há 2 dias",
       "duracao": "1:18:51",
       "curtidas_texto": "5",
       "curtidas": 5,
-      "comentarios_texto": "0 comentários\nOrdenar por",
+      "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
     {
@@ -305,7 +304,7 @@
       "duracao": "1:22:29",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "comentarios_texto": "3 comentários",
+      "comentarios_texto": "3 comentários\nOrdenar por",
       "comentarios": 3
     }
   ],
@@ -321,8 +320,8 @@
       "playlist_id": "PLXx5SVgSIDGI",
       "titulo": "The Deep Horde",
       "url": "https://www.youtube.com/playlist?list=PLXx5SVgSIDGI",
-      "videos_texto": "2 vídeos",
-      "total_videos": 2
+      "videos_texto": "3 vídeos",
+      "total_videos": 3
     },
     {
       "playlist_id": "PLKzT9u7Y6riA",
@@ -491,36 +490,36 @@
       "video": {
         "quantidade": 10,
         "visualizacoes_soma": 365,
-        "curtidas_soma": 18,
+        "curtidas_soma": 17,
         "comentarios_soma": 0,
         "visualizacoes_media": 36.5,
-        "taxa_engajamento_pct": 4.93
+        "taxa_engajamento_pct": 4.66
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 1898,
+        "visualizacoes_soma": 1944,
         "curtidas_soma": 25,
         "comentarios_soma": 0,
-        "visualizacoes_media": 379.6,
-        "taxa_engajamento_pct": 1.32
+        "visualizacoes_media": 388.8,
+        "taxa_engajamento_pct": 1.29
       },
       "live": {
         "quantidade": 3,
-        "visualizacoes_soma": 152,
+        "visualizacoes_soma": 159,
         "curtidas_soma": 9,
         "comentarios_soma": 3,
-        "visualizacoes_media": 50.7,
-        "taxa_engajamento_pct": 7.89
+        "visualizacoes_media": 53.0,
+        "taxa_engajamento_pct": 7.55
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 2415,
-    "curtidas_soma": 52,
+    "visualizacoes_soma": 2468,
+    "curtidas_soma": 51,
     "comentarios_soma": 3,
-    "visualizacoes_media": 134.2,
-    "curtidas_media": 2.9,
+    "visualizacoes_media": 137.1,
+    "curtidas_media": 2.8,
     "comentarios_media": 0.2,
-    "taxa_engajamento_pct": 2.28,
+    "taxa_engajamento_pct": 2.19,
     "video_mais_visto": {
       "titulo": "Depois de 3 meses voltei pro Fortnite🎉.       #shorts #fortniteclips",
       "url": "https://www.youtube.com/watch?v=s1-Y5PlZYdk",
@@ -536,8 +535,8 @@
   "tendencia": {
     "atual": {
       "inscritos": 147,
-      "total_videos": 286,
-      "visualizacoes_totais": 48041
+      "total_videos": 287,
+      "visualizacoes_totais": 48100
     },
     "comparacoes": [
       {
@@ -546,8 +545,8 @@
         "dias": 1,
         "deltas": {
           "inscritos": 0,
-          "total_videos": 1,
-          "visualizacoes_totais": 136
+          "total_videos": 2,
+          "visualizacoes_totais": 195
         }
       },
       {
@@ -556,8 +555,8 @@
         "dias": 8,
         "deltas": {
           "inscritos": 3,
-          "total_videos": 7,
-          "visualizacoes_totais": 758
+          "total_videos": 8,
+          "visualizacoes_totais": 817
         }
       },
       {
@@ -566,8 +565,8 @@
         "dias": 30,
         "deltas": {
           "inscritos": 14,
-          "total_videos": 31,
-          "visualizacoes_totais": 4729
+          "total_videos": 32,
+          "visualizacoes_totais": 4788
         }
       }
     ]
@@ -578,28 +577,28 @@
       {
         "video_id": "MPLWTzqLHmU",
         "titulo": "Derrotando o infinito supremo e ganhando a picareta de PRÊMIO 🎉",
-        "visualizacoes": 65,
-        "delta_visualizacoes": 43,
+        "visualizacoes": 73,
+        "delta_visualizacoes": 51,
         "delta_curtidas": 1
       },
       {
         "video_id": "lR3hemIqWwQ",
         "titulo": "🔴GUERRA TOTAL EM ALBION ONLINE! ⚔️ PTK AO VIVO",
-        "visualizacoes": 88,
-        "delta_visualizacoes": 6,
+        "visualizacoes": 92,
+        "delta_visualizacoes": 10,
+        "delta_curtidas": 0
+      },
+      {
+        "video_id": "Hna3uoyhybk",
+        "titulo": "🔴 Voltei pro Fortnite Infinito! Será que hoje sai a vitória?",
+        "visualizacoes": 21,
+        "delta_visualizacoes": 5,
         "delta_curtidas": 0
       },
       {
         "video_id": "De4MYBvAshs",
         "titulo": "🔴SALAZAR ME JOGOU NO ESGOTO… O QUE TEM AQUI EMBAIXO?! 😨 | Resident Evil 4 Remake",
         "visualizacoes": 46,
-        "delta_visualizacoes": 2,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "Hna3uoyhybk",
-        "titulo": "🔴 Voltei pro Fortnite Infinito! Será que hoje sai a vitória?",
-        "visualizacoes": 18,
         "delta_visualizacoes": 2,
         "delta_curtidas": 0
       },
@@ -613,9 +612,14 @@
     ],
     "novos": [
       {
+        "video_id": "gi2r5tP509Y",
+        "titulo": "ESSE JOGO É UM CAOS!",
+        "visualizacoes": 0
+      },
+      {
         "video_id": "pkDQpK_IvPA",
         "titulo": "Como PERDI essa KILL??? 😱",
-        "visualizacoes": 72
+        "visualizacoes": 118
       }
     ]
   },
