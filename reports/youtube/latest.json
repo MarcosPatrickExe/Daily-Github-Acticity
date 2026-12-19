@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-18T19:58:29.028439+00:00",
-  "gerado_em_local": "18/12/2026 16:58:29",
+  "gerado_em": "2026-12-19T19:14:44.049477+00:00",
+  "gerado_em_local": "19/12/2026 16:14:44",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
@@ -15,10 +15,10 @@
     "pais": "Brasil",
     "inscritos_texto": "147 inscritos",
     "inscritos": 147,
-    "videos_texto": "288 vídeos",
-    "total_videos": 288,
-    "visualizacoes_texto": "48.302 visualizações",
-    "visualizacoes_totais": 48302,
+    "videos_texto": "289 vídeos",
+    "total_videos": 289,
+    "visualizacoes_texto": "48.292 visualizações",
+    "visualizacoes_totais": 48292,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -49,14 +49,29 @@
   },
   "videos": [
     {
+      "video_id": "y9mbrVvsFx8",
+      "tipo": "video",
+      "titulo": "ENFRENTEI O VERDUGO",
+      "url": "https://www.youtube.com/watch?v=y9mbrVvsFx8",
+      "thumbnail": "https://i.ytimg.com/vi/y9mbrVvsFx8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC66tBHpCCA00wXizZw_EPth1unuQ",
+      "visualizacoes_texto": "3 visualizações",
+      "visualizacoes": 3,
+      "publicado_texto": "há 22 horas",
+      "duracao": "13:28",
+      "curtidas_texto": "1",
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
       "video_id": "gi2r5tP509Y",
       "tipo": "video",
       "titulo": "ESSE JOGO É UM CAOS!",
       "url": "https://www.youtube.com/watch?v=gi2r5tP509Y",
       "thumbnail": "https://i.ytimg.com/vi/gi2r5tP509Y/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAEzLmRv9Fy5znP2sms1V_bApvtMQ",
-      "visualizacoes_texto": "10 visualizações",
-      "visualizacoes": 10,
-      "publicado_texto": "há 1 dia",
+      "visualizacoes_texto": "11 visualizações",
+      "visualizacoes": 11,
+      "publicado_texto": "há 2 dias",
       "duracao": "28:18",
       "curtidas_texto": "1",
       "curtidas": 1,
@@ -71,7 +86,7 @@
       "thumbnail": "https://i.ytimg.com/vi/MPLWTzqLHmU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBan8kMJuOxHSQKnZjA4i3-am0OPw",
       "visualizacoes_texto": "79 visualizações",
       "visualizacoes": 79,
-      "publicado_texto": "há 3 dias",
+      "publicado_texto": "há 4 dias",
       "duracao": "12:35",
       "curtidas_texto": "3",
       "curtidas": 3,
@@ -86,10 +101,12 @@
       "thumbnail": "https://i.ytimg.com/vi/LZQ4isE188g/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBF75Nd-JeizZr4h3o16CJapebebA",
       "visualizacoes_texto": "51 visualizações",
       "visualizacoes": 51,
-      "publicado_texto": "há 7 dias",
+      "publicado_texto": "há 8 dias",
       "duracao": "8:35",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "ht-D4CC7qGQ",
@@ -99,7 +116,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ht-D4CC7qGQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOUzolj_h9htD8g7n5HOcJqmDdLQ",
       "visualizacoes_texto": "19 visualizações",
       "visualizacoes": 19,
-      "publicado_texto": "há 9 dias",
+      "publicado_texto": "há 10 dias",
       "duracao": "16:36",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -130,7 +147,9 @@
       "publicado_texto": "há 2 semanas",
       "duracao": "23:01",
       "curtidas_texto": "4",
-      "curtidas": 4
+      "curtidas": 4,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "dS7wPFJTgfM",
@@ -143,7 +162,9 @@
       "publicado_texto": "há 2 semanas",
       "duracao": "24:55",
       "curtidas_texto": "1",
-      "curtidas": 1
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "u9cqKmOZxp4",
@@ -171,22 +192,7 @@
       "publicado_texto": "há 3 semanas",
       "duracao": "24:31",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
-    },
-    {
-      "video_id": "8-2KBxFIoEE",
-      "tipo": "video",
-      "titulo": "o TEMIDO LABIRINTO do castelo | RE4 remake | Parte 13",
-      "url": "https://www.youtube.com/watch?v=8-2KBxFIoEE",
-      "thumbnail": "https://i.ytimg.com/vi/8-2KBxFIoEE/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBgJDNsXTMGsinoi2pKxwf3uPUbCg",
-      "visualizacoes_texto": "57 visualizações",
-      "visualizacoes": 57,
-      "publicado_texto": "há 3 semanas",
-      "duracao": "11:52",
-      "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 1
     },
     {
       "video_id": "KmpdIRVy3Nk",
@@ -196,8 +202,10 @@
       "thumbnail": "https://i.ytimg.com/vi/KmpdIRVy3Nk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBAJ7X0Kr1ZWsk_CmfNjHp9Q1jaQQ",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "visualizacoes_texto": "137 visualizações",
-      "visualizacoes": 137
+      "visualizacoes_texto": "168 visualizações",
+      "visualizacoes": 168,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "pkDQpK_IvPA",
@@ -207,8 +215,8 @@
       "thumbnail": "https://i.ytimg.com/vi/pkDQpK_IvPA/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLAo4HlkupmKXPwrN7gjG_r-xybzFg",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "visualizacoes_texto": "126 visualizações",
-      "visualizacoes": 126,
+      "visualizacoes_texto": "127 visualizações",
+      "visualizacoes": 127,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -221,7 +229,9 @@
       "curtidas_texto": "7",
       "curtidas": 7,
       "visualizacoes_texto": "477 visualizações",
-      "visualizacoes": 477
+      "visualizacoes": 477,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "AUKta6ZfRAA",
@@ -232,7 +242,9 @@
       "curtidas_texto": "2",
       "curtidas": 2,
       "visualizacoes_texto": "38 visualizações",
-      "visualizacoes": 38
+      "visualizacoes": 38,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "vocWrOI4Y48",
@@ -243,7 +255,9 @@
       "curtidas_texto": "1",
       "curtidas": 1,
       "visualizacoes_texto": "18 visualizações",
-      "visualizacoes": 18
+      "visualizacoes": 18,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "Hna3uoyhybk",
@@ -253,10 +267,12 @@
       "thumbnail": "https://i.ytimg.com/vi/Hna3uoyhybk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCqtkdRlTwKI7a_5p5Oyx0vANF6gw",
       "visualizacoes_texto": "22 visualizações",
       "visualizacoes": 22,
-      "publicado_texto": "Transmitido há 4 dias",
+      "publicado_texto": "Transmitido há 5 dias",
       "duracao": "1:17:09",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "lR3hemIqWwQ",
@@ -266,12 +282,10 @@
       "thumbnail": "https://i.ytimg.com/vi/lR3hemIqWwQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBi29IcrnG4Vb7Ijbk5GK2if21W8A",
       "visualizacoes_texto": "104 visualizações",
       "visualizacoes": 104,
-      "publicado_texto": "Transmitido há 4 dias",
+      "publicado_texto": "Transmitido há 5 dias",
       "duracao": "1:18:51",
       "curtidas_texto": "5",
-      "curtidas": 5,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 5
     },
     {
       "video_id": "De4MYBvAshs",
@@ -281,10 +295,12 @@
       "thumbnail": "https://i.ytimg.com/vi/De4MYBvAshs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDXo_SY0-3n4fy47OlW9GGS_FpbCQ",
       "visualizacoes_texto": "46 visualizações",
       "visualizacoes": 46,
-      "publicado_texto": "Transmitido há 11 dias",
+      "publicado_texto": "Transmitido há 12 dias",
       "duracao": "1:22:29",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "3 comentários",
+      "comentarios": 3
     }
   ],
   "playlists": [
@@ -468,37 +484,37 @@
     "por_tipo": {
       "video": {
         "quantidade": 10,
-        "visualizacoes_soma": 381,
-        "curtidas_soma": 19,
+        "visualizacoes_soma": 328,
+        "curtidas_soma": 18,
         "comentarios_soma": 0,
-        "visualizacoes_media": 38.1,
-        "taxa_engajamento_pct": 4.99
+        "visualizacoes_media": 32.8,
+        "taxa_engajamento_pct": 5.49
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 796,
+        "visualizacoes_soma": 828,
         "curtidas_soma": 14,
         "comentarios_soma": 0,
-        "visualizacoes_media": 159.2,
-        "taxa_engajamento_pct": 1.76
+        "visualizacoes_media": 165.6,
+        "taxa_engajamento_pct": 1.69
       },
       "live": {
         "quantidade": 3,
         "visualizacoes_soma": 172,
         "curtidas_soma": 9,
-        "comentarios_soma": 0,
+        "comentarios_soma": 3,
         "visualizacoes_media": 57.3,
-        "taxa_engajamento_pct": 5.23
+        "taxa_engajamento_pct": 6.98
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 1349,
-    "curtidas_soma": 42,
-    "comentarios_soma": 0,
-    "visualizacoes_media": 74.9,
+    "visualizacoes_soma": 1328,
+    "curtidas_soma": 41,
+    "comentarios_soma": 3,
+    "visualizacoes_media": 73.8,
     "curtidas_media": 2.3,
-    "comentarios_media": 0.0,
-    "taxa_engajamento_pct": 3.11,
+    "comentarios_media": 0.2,
+    "taxa_engajamento_pct": 3.31,
     "video_mais_visto": {
       "titulo": "Fortnite em primeira pessoa está ótimo  😱 #shorts",
       "url": "https://www.youtube.com/watch?v=0mCM0jwtL3E",
@@ -511,96 +527,87 @@
     }
   },
   "avisos": [
-    "Contagem de comentários não carregou a tempo no vídeo LZQ4isE188g.",
     "Contagem de comentários não carregou a tempo no vídeo jw9UkcBIIJA.",
-    "Contagem de comentários não carregou a tempo no vídeo J7R3jbRiKNg.",
-    "Contagem de comentários não carregou a tempo no vídeo dS7wPFJTgfM.",
-    "Contagem de comentários não carregou a tempo no vídeo 8-2KBxFIoEE.",
-    "Contagem de comentários não carregou a tempo no vídeo KmpdIRVy3Nk.",
-    "Contagem de comentários não carregou a tempo no vídeo 0mCM0jwtL3E.",
-    "Contagem de comentários não carregou a tempo no vídeo AUKta6ZfRAA.",
-    "Contagem de comentários não carregou a tempo no vídeo vocWrOI4Y48.",
-    "Contagem de comentários não carregou a tempo no vídeo Hna3uoyhybk.",
-    "Contagem de comentários não carregou a tempo no vídeo De4MYBvAshs."
+    "Contagem de comentários não carregou a tempo no vídeo iIogmqr7Wj8.",
+    "Contagem de comentários não carregou a tempo no vídeo lR3hemIqWwQ."
   ],
   "tendencia": {
     "atual": {
       "inscritos": 147,
-      "total_videos": 288,
-      "visualizacoes_totais": 48302
+      "total_videos": 289,
+      "visualizacoes_totais": 48292
     },
     "comparacoes": [
       {
         "janela": "1 dia",
-        "data": "2026-12-17",
+        "data": "2026-12-18",
         "dias": 1,
         "deltas": {
           "inscritos": 0,
-          "total_videos": 0,
-          "visualizacoes_totais": 130
+          "total_videos": 1,
+          "visualizacoes_totais": -10
         }
       },
       {
         "janela": "7 dias",
-        "data": "2026-12-11",
+        "data": "2026-12-12",
         "dias": 7,
         "deltas": {
           "inscritos": 3,
-          "total_videos": 7,
-          "visualizacoes_totais": 955
+          "total_videos": 8,
+          "visualizacoes_totais": 997
         }
       },
       {
         "janela": "30 dias",
-        "data": "2026-11-18",
+        "data": "2026-11-19",
         "dias": 30,
         "deltas": {
           "inscritos": 14,
-          "total_videos": 32,
-          "visualizacoes_totais": 4403
+          "total_videos": 31,
+          "visualizacoes_totais": 4315
         }
       }
     ]
   },
   "crescimento_videos": {
-    "referencia": "2026-12-17",
+    "referencia": "2026-12-18",
     "destaques": [
       {
         "video_id": "KmpdIRVy3Nk",
         "titulo": "ACHAMOS O MJOLNIR DO THOR NO FORTNITE!",
-        "visualizacoes": 137,
-        "delta_visualizacoes": 112,
-        "delta_curtidas": null
-      },
-      {
-        "video_id": "lR3hemIqWwQ",
-        "titulo": "🔴GUERRA TOTAL EM ALBION ONLINE! ⚔️ PTK AO VIVO",
-        "visualizacoes": 104,
-        "delta_visualizacoes": 6,
+        "visualizacoes": 168,
+        "delta_visualizacoes": 31,
         "delta_curtidas": 0
       },
       {
         "video_id": "gi2r5tP509Y",
         "titulo": "ESSE JOGO É UM CAOS!",
-        "visualizacoes": 10,
-        "delta_visualizacoes": 3,
+        "visualizacoes": 11,
+        "delta_visualizacoes": 1,
         "delta_curtidas": 0
       },
       {
-        "video_id": "MPLWTzqLHmU",
-        "titulo": "Derrotando o infinito supremo e ganhando a picareta de PRÊMIO 🎉",
-        "visualizacoes": 79,
-        "delta_visualizacoes": 2,
-        "delta_curtidas": 1
+        "video_id": "pkDQpK_IvPA",
+        "titulo": "Como PERDI essa KILL??? 😱",
+        "visualizacoes": 127,
+        "delta_visualizacoes": 1,
+        "delta_curtidas": 0
       }
     ],
-    "novos": []
+    "novos": [
+      {
+        "video_id": "y9mbrVvsFx8",
+        "titulo": "ENFRENTEI O VERDUGO",
+        "visualizacoes": 3
+      }
+    ]
   },
   "diagnostico": {
     "ok": false,
     "problemas": [
-      "11 de 18 vídeos sem comentários — provável mudança no layout do YouTube.",
-      "A coleta registrou 11 aviso(s) — veja a seção de avisos."
+      "A coleta registrou 3 aviso(s) — veja a seção de avisos.",
+      "As visualizações totais caíram 10 desde 2026-12-18 — esse número só deveria crescer."
     ]
   }
 }
