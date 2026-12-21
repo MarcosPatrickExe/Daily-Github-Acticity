@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-20T19:29:23.230569+00:00",
-  "gerado_em_local": "20/12/2026 16:29:23",
+  "gerado_em": "2026-12-21T22:42:56.586821+00:00",
+  "gerado_em_local": "21/12/2026 19:42:56",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
@@ -13,12 +13,12 @@
     "rss": "https://www.youtube.com/feeds/videos.xml?channel_id=UCB0Xu_75SQQIHVjaTmGBYuQ",
     "palavras_chave": "gameplay tiro games \"rocket league\" \"call of duty\" \"black ops\" battlefield \"left for dead\" Fortnite \"gameplay de fortnite\" live \"elden ring\" \"elden ring nightreign\" nightreign \"dark souls\" jogos \"left for dead 2\" patrickson_plays ptk_joga PTK_Joga alanzoka \"pc gamer\" terror \"ptk joga\" \"PTK joga\" \"patrickson plays\" patricksonplays silksong \"jogando silksong\" \"hollow knight\" hollowknight ptk patrickson plays PTK ptkjoga PTKjoga",
     "pais": "Brasil",
-    "inscritos_texto": "147 inscritos",
-    "inscritos": 147,
-    "videos_texto": "289 vídeos",
-    "total_videos": 289,
-    "visualizacoes_texto": "48.315 visualizações",
-    "visualizacoes_totais": 48315,
+    "inscritos_texto": "148 inscritos",
+    "inscritos": 148,
+    "videos_texto": "291 vídeos",
+    "total_videos": 291,
+    "visualizacoes_texto": "48.348 visualizações",
+    "visualizacoes_totais": 48348,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -49,14 +49,29 @@
   },
   "videos": [
     {
+      "video_id": "I8szHjCFPjs",
+      "tipo": "video",
+      "titulo": "minha PRIMEIRA vez no ALBION ONLINE ⚔️",
+      "url": "https://www.youtube.com/watch?v=I8szHjCFPjs",
+      "thumbnail": "https://i.ytimg.com/vi/I8szHjCFPjs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA5X3_KZcTkHgUy5Vs0G03F-cHA9Q",
+      "visualizacoes_texto": "7 visualizações",
+      "visualizacoes": 7,
+      "publicado_texto": "há 7 horas",
+      "duracao": "6:22",
+      "curtidas_texto": "1",
+      "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
       "video_id": "y9mbrVvsFx8",
       "tipo": "video",
       "titulo": "ENFRENTEI O VERDUGO",
       "url": "https://www.youtube.com/watch?v=y9mbrVvsFx8",
       "thumbnail": "https://i.ytimg.com/vi/y9mbrVvsFx8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC66tBHpCCA00wXizZw_EPth1unuQ",
-      "visualizacoes_texto": "12 visualizações",
-      "visualizacoes": 12,
-      "publicado_texto": "há 1 dia",
+      "visualizacoes_texto": "15 visualizações",
+      "visualizacoes": 15,
+      "publicado_texto": "há 3 dias",
       "duracao": "13:28",
       "curtidas_texto": "1",
       "curtidas": 1,
@@ -69,13 +84,13 @@
       "titulo": "ESSE JOGO É UM CAOS!",
       "url": "https://www.youtube.com/watch?v=gi2r5tP509Y",
       "thumbnail": "https://i.ytimg.com/vi/gi2r5tP509Y/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAEzLmRv9Fy5znP2sms1V_bApvtMQ",
-      "visualizacoes_texto": "11 visualizações",
-      "visualizacoes": 11,
-      "publicado_texto": "há 3 dias",
+      "visualizacoes_texto": "12 visualizações",
+      "visualizacoes": 12,
+      "publicado_texto": "há 5 dias",
       "duracao": "28:18",
       "curtidas_texto": "1",
       "curtidas": 1,
-      "comentarios_texto": "0 comentários\nOrdenar por",
+      "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
     {
@@ -86,7 +101,7 @@
       "thumbnail": "https://i.ytimg.com/vi/MPLWTzqLHmU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBan8kMJuOxHSQKnZjA4i3-am0OPw",
       "visualizacoes_texto": "81 visualizações",
       "visualizacoes": 81,
-      "publicado_texto": "há 5 dias",
+      "publicado_texto": "há 6 dias",
       "duracao": "12:35",
       "curtidas_texto": "3",
       "curtidas": 3,
@@ -101,11 +116,11 @@
       "thumbnail": "https://i.ytimg.com/vi/LZQ4isE188g/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBF75Nd-JeizZr4h3o16CJapebebA",
       "visualizacoes_texto": "51 visualizações",
       "visualizacoes": 51,
-      "publicado_texto": "há 9 dias",
+      "publicado_texto": "há 11 dias",
       "duracao": "8:35",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "comentarios_texto": "0 comentários",
+      "comentarios_texto": "0 comentários\nOrdenar por",
       "comentarios": 0
     },
     {
@@ -116,10 +131,12 @@
       "thumbnail": "https://i.ytimg.com/vi/ht-D4CC7qGQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOUzolj_h9htD8g7n5HOcJqmDdLQ",
       "visualizacoes_texto": "20 visualizações",
       "visualizacoes": 20,
-      "publicado_texto": "há 11 dias",
+      "publicado_texto": "há 12 dias",
       "duracao": "16:36",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "jw9UkcBIIJA",
@@ -132,7 +149,9 @@
       "publicado_texto": "há 2 semanas",
       "duracao": "17:16",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "J7R3jbRiKNg",
@@ -180,21 +199,6 @@
       "comentarios": 0
     },
     {
-      "video_id": "iIogmqr7Wj8",
-      "tipo": "video",
-      "titulo": "interrompi a CEITA DOS ZUMBIS do CASTELO | Parte 14",
-      "url": "https://www.youtube.com/watch?v=iIogmqr7Wj8",
-      "thumbnail": "https://i.ytimg.com/vi/iIogmqr7Wj8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDNhSSv2VNr4a65qtdpcDREbkf5QQ",
-      "visualizacoes_texto": "3 visualizações",
-      "visualizacoes": 3,
-      "publicado_texto": "há 3 semanas",
-      "duracao": "24:31",
-      "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
-    },
-    {
       "video_id": "KmpdIRVy3Nk",
       "tipo": "short",
       "titulo": "ACHAMOS O MJOLNIR DO THOR NO FORTNITE!",
@@ -202,8 +206,8 @@
       "thumbnail": "https://i.ytimg.com/vi/KmpdIRVy3Nk/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLBAJ7X0Kr1ZWsk_CmfNjHp9Q1jaQQ",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "visualizacoes_texto": "170 visualizações",
-      "visualizacoes": 170,
+      "visualizacoes_texto": "171 visualizações",
+      "visualizacoes": 171,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -241,8 +245,8 @@
       "thumbnail": "https://i.ytimg.com/vi/AUKta6ZfRAA/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLCAB7YDKdW2j6vdLF4wInAJiOP86g",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "visualizacoes_texto": "38 visualizações",
-      "visualizacoes": 38,
+      "visualizacoes_texto": "39 visualizações",
+      "visualizacoes": 39,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -255,7 +259,22 @@
       "curtidas_texto": "1",
       "curtidas": 1,
       "visualizacoes_texto": "18 visualizações",
-      "visualizacoes": 18
+      "visualizacoes": 18,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
+      "video_id": "rwtVcYQrG18",
+      "tipo": "live",
+      "titulo": "🔴 PTK Virou Cowboy no Overwatch 2! Só Tiro Insano 😂 | AO VIVO",
+      "url": "https://www.youtube.com/watch?v=rwtVcYQrG18",
+      "thumbnail": "https://i.ytimg.com/vi/rwtVcYQrG18/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAVAUmR4P3cgSPjZylXH5kvpu2RWw",
+      "visualizacoes_texto": "23 visualizações",
+      "visualizacoes": 23,
+      "publicado_texto": "Transmitido há 1 dia",
+      "duracao": "1:31:34",
+      "curtidas_texto": "3",
+      "curtidas": 3
     },
     {
       "video_id": "Hna3uoyhybk",
@@ -265,12 +284,10 @@
       "thumbnail": "https://i.ytimg.com/vi/Hna3uoyhybk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCqtkdRlTwKI7a_5p5Oyx0vANF6gw",
       "visualizacoes_texto": "22 visualizações",
       "visualizacoes": 22,
-      "publicado_texto": "Transmitido há 6 dias",
+      "publicado_texto": "Transmitido há 7 dias",
       "duracao": "1:17:09",
       "curtidas_texto": "2",
-      "curtidas": 2,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 2
     },
     {
       "video_id": "lR3hemIqWwQ",
@@ -280,32 +297,26 @@
       "thumbnail": "https://i.ytimg.com/vi/lR3hemIqWwQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBi29IcrnG4Vb7Ijbk5GK2if21W8A",
       "visualizacoes_texto": "104 visualizações",
       "visualizacoes": 104,
-      "publicado_texto": "Transmitido há 6 dias",
+      "publicado_texto": "Transmitido há 7 dias",
       "duracao": "1:18:51",
       "curtidas_texto": "5",
       "curtidas": 5
-    },
-    {
-      "video_id": "De4MYBvAshs",
-      "tipo": "live",
-      "titulo": "🔴SALAZAR ME JOGOU NO ESGOTO… O QUE TEM AQUI EMBAIXO?! 😨 | Resident Evil 4 Remake",
-      "url": "https://www.youtube.com/watch?v=De4MYBvAshs",
-      "thumbnail": "https://i.ytimg.com/vi/De4MYBvAshs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLDXo_SY0-3n4fy47OlW9GGS_FpbCQ",
-      "visualizacoes_texto": "46 visualizações",
-      "visualizacoes": 46,
-      "publicado_texto": "Transmitido há 13 dias",
-      "duracao": "1:22:29",
-      "curtidas_texto": "2",
-      "curtidas": 2
     }
   ],
   "playlists": [
     {
+      "playlist_id": "PLTfzDQxoH6EE",
+      "titulo": "Overwatch 2",
+      "url": "https://www.youtube.com/playlist?list=PLTfzDQxoH6EE",
+      "videos_texto": "Um vídeo",
+      "total_videos": 1
+    },
+    {
       "playlist_id": "PLMYIqfMU_LAU",
       "titulo": "Albion Online",
       "url": "https://www.youtube.com/playlist?list=PLMYIqfMU_LAU",
-      "videos_texto": "2 vídeos",
-      "total_videos": 2
+      "videos_texto": "5 vídeos",
+      "total_videos": 5
     },
     {
       "playlist_id": "PLXx5SVgSIDGI",
@@ -467,50 +478,43 @@
       "url": "https://www.youtube.com/playlist?list=PLn1eC3WaPHoYRcr2ozxaYNXLqpnWvO8eY",
       "videos_texto": "8 vídeos",
       "total_videos": 8
-    },
-    {
-      "playlist_id": "PLn1eC3WaPHoYSbV_ZO1OnnrZ0M9tfbtir",
-      "titulo": "Hollow Knight Silksong",
-      "url": "https://www.youtube.com/playlist?list=PLn1eC3WaPHoYSbV_ZO1OnnrZ0M9tfbtir",
-      "videos_texto": "58 vídeos",
-      "total_videos": 58
     }
   ],
   "resumo": {
     "por_tipo": {
       "video": {
         "quantidade": 10,
-        "visualizacoes_soma": 340,
+        "visualizacoes_soma": 348,
         "curtidas_soma": 18,
         "comentarios_soma": 0,
-        "visualizacoes_media": 34.0,
-        "taxa_engajamento_pct": 5.29
+        "visualizacoes_media": 34.8,
+        "taxa_engajamento_pct": 5.17
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 831,
+        "visualizacoes_soma": 833,
         "curtidas_soma": 14,
         "comentarios_soma": 0,
-        "visualizacoes_media": 166.2,
+        "visualizacoes_media": 166.6,
         "taxa_engajamento_pct": 1.68
       },
       "live": {
         "quantidade": 3,
-        "visualizacoes_soma": 172,
-        "curtidas_soma": 9,
+        "visualizacoes_soma": 149,
+        "curtidas_soma": 10,
         "comentarios_soma": 0,
-        "visualizacoes_media": 57.3,
-        "taxa_engajamento_pct": 5.23
+        "visualizacoes_media": 49.7,
+        "taxa_engajamento_pct": 6.71
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 1343,
-    "curtidas_soma": 41,
+    "visualizacoes_soma": 1330,
+    "curtidas_soma": 42,
     "comentarios_soma": 0,
-    "visualizacoes_media": 74.6,
+    "visualizacoes_media": 73.9,
     "curtidas_media": 2.3,
     "comentarios_media": 0.0,
-    "taxa_engajamento_pct": 3.05,
+    "taxa_engajamento_pct": 3.16,
     "video_mais_visto": {
       "titulo": "Fortnite em primeira pessoa está ótimo  😱 #shorts",
       "url": "https://www.youtube.com/watch?v=0mCM0jwtL3E",
@@ -523,96 +527,98 @@
     }
   },
   "avisos": [
-    "Contagem de comentários não carregou a tempo no vídeo ht-D4CC7qGQ.",
-    "Contagem de comentários não carregou a tempo no vídeo jw9UkcBIIJA.",
-    "Contagem de comentários não carregou a tempo no vídeo vocWrOI4Y48.",
-    "Contagem de comentários não carregou a tempo no vídeo lR3hemIqWwQ.",
-    "Contagem de comentários não carregou a tempo no vídeo De4MYBvAshs."
+    "Contagem de comentários não carregou a tempo no vídeo rwtVcYQrG18.",
+    "Contagem de comentários não carregou a tempo no vídeo Hna3uoyhybk.",
+    "Contagem de comentários não carregou a tempo no vídeo lR3hemIqWwQ."
   ],
   "tendencia": {
     "atual": {
-      "inscritos": 147,
-      "total_videos": 289,
-      "visualizacoes_totais": 48315
+      "inscritos": 148,
+      "total_videos": 291,
+      "visualizacoes_totais": 48348
     },
     "comparacoes": [
       {
         "janela": "1 dia",
-        "data": "2026-12-19",
+        "data": "2026-12-20",
         "dias": 1,
         "deltas": {
-          "inscritos": 0,
-          "total_videos": 0,
-          "visualizacoes_totais": 23
+          "inscritos": 1,
+          "total_videos": 2,
+          "visualizacoes_totais": 33
         }
       },
       {
         "janela": "7 dias",
-        "data": "2026-12-13",
+        "data": "2026-12-14",
         "dias": 7,
         "deltas": {
-          "inscritos": 3,
-          "total_videos": 7,
-          "visualizacoes_totais": 995
+          "inscritos": 1,
+          "total_videos": 8,
+          "visualizacoes_totais": 573
         }
       },
       {
         "janela": "30 dias",
-        "data": "2026-11-20",
+        "data": "2026-11-21",
         "dias": 30,
         "deltas": {
-          "inscritos": 13,
+          "inscritos": 14,
           "total_videos": 31,
-          "visualizacoes_totais": 4291
+          "visualizacoes_totais": 3938
         }
       }
     ]
   },
   "crescimento_videos": {
-    "referencia": "2026-12-19",
+    "referencia": "2026-12-20",
     "destaques": [
       {
         "video_id": "y9mbrVvsFx8",
         "titulo": "ENFRENTEI O VERDUGO",
-        "visualizacoes": 12,
-        "delta_visualizacoes": 9,
+        "visualizacoes": 15,
+        "delta_visualizacoes": 3,
+        "delta_curtidas": 0
+      },
+      {
+        "video_id": "AUKta6ZfRAA",
+        "titulo": "que JOGO MARAVILHOSO #shorts",
+        "visualizacoes": 39,
+        "delta_visualizacoes": 1,
         "delta_curtidas": 0
       },
       {
         "video_id": "KmpdIRVy3Nk",
         "titulo": "ACHAMOS O MJOLNIR DO THOR NO FORTNITE!",
-        "visualizacoes": 170,
-        "delta_visualizacoes": 2,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "MPLWTzqLHmU",
-        "titulo": "Derrotando o infinito supremo e ganhando a picareta de PRÊMIO 🎉",
-        "visualizacoes": 81,
-        "delta_visualizacoes": 2,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "ht-D4CC7qGQ",
-        "titulo": "tive ACESSO EXCLUSIVO para jogar o The Deep Horde (Parte 1)",
-        "visualizacoes": 20,
+        "visualizacoes": 171,
         "delta_visualizacoes": 1,
         "delta_curtidas": 0
       },
       {
-        "video_id": "pkDQpK_IvPA",
-        "titulo": "Como PERDI essa KILL??? 😱",
-        "visualizacoes": 128,
+        "video_id": "gi2r5tP509Y",
+        "titulo": "ESSE JOGO É UM CAOS!",
+        "visualizacoes": 12,
         "delta_visualizacoes": 1,
         "delta_curtidas": 0
       }
     ],
-    "novos": []
+    "novos": [
+      {
+        "video_id": "I8szHjCFPjs",
+        "titulo": "minha PRIMEIRA vez no ALBION ONLINE ⚔️",
+        "visualizacoes": 7
+      },
+      {
+        "video_id": "rwtVcYQrG18",
+        "titulo": "🔴 PTK Virou Cowboy no Overwatch 2! Só Tiro Insano 😂 | AO VIVO",
+        "visualizacoes": 23
+      }
+    ]
   },
   "diagnostico": {
     "ok": false,
     "problemas": [
-      "A coleta registrou 5 aviso(s) — veja a seção de avisos."
+      "A coleta registrou 3 aviso(s) — veja a seção de avisos."
     ]
   }
 }
