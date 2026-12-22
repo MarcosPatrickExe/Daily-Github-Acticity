@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-12-21T22:42:56.586821+00:00",
-  "gerado_em_local": "21/12/2026 19:42:56",
+  "gerado_em": "2026-12-22T21:00:07.713772+00:00",
+  "gerado_em_local": "22/12/2026 18:00:07",
   "url_origem": "https://www.youtube.com/@patrickson_plays",
   "canal": {
     "nome": "PTK_Joga",
@@ -15,10 +15,10 @@
     "pais": "Brasil",
     "inscritos_texto": "148 inscritos",
     "inscritos": 148,
-    "videos_texto": "291 vídeos",
-    "total_videos": 291,
-    "visualizacoes_texto": "48.348 visualizações",
-    "visualizacoes_totais": 48348,
+    "videos_texto": "292 vídeos",
+    "total_videos": 292,
+    "visualizacoes_texto": "48.386 visualizações",
+    "visualizacoes_totais": 48386,
     "criado_em_texto": "Inscreveu-se em 29 de dez. de 2021",
     "links": [
       {
@@ -54,9 +54,9 @@
       "titulo": "minha PRIMEIRA vez no ALBION ONLINE ⚔️",
       "url": "https://www.youtube.com/watch?v=I8szHjCFPjs",
       "thumbnail": "https://i.ytimg.com/vi/I8szHjCFPjs/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA5X3_KZcTkHgUy5Vs0G03F-cHA9Q",
-      "visualizacoes_texto": "7 visualizações",
-      "visualizacoes": 7,
-      "publicado_texto": "há 7 horas",
+      "visualizacoes_texto": "52 visualizações",
+      "visualizacoes": 52,
+      "publicado_texto": "há 1 dia",
       "duracao": "6:22",
       "curtidas_texto": "1",
       "curtidas": 1,
@@ -69,8 +69,8 @@
       "titulo": "ENFRENTEI O VERDUGO",
       "url": "https://www.youtube.com/watch?v=y9mbrVvsFx8",
       "thumbnail": "https://i.ytimg.com/vi/y9mbrVvsFx8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLC66tBHpCCA00wXizZw_EPth1unuQ",
-      "visualizacoes_texto": "15 visualizações",
-      "visualizacoes": 15,
+      "visualizacoes_texto": "16 visualizações",
+      "visualizacoes": 16,
       "publicado_texto": "há 3 dias",
       "duracao": "13:28",
       "curtidas_texto": "1",
@@ -101,7 +101,7 @@
       "thumbnail": "https://i.ytimg.com/vi/MPLWTzqLHmU/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBan8kMJuOxHSQKnZjA4i3-am0OPw",
       "visualizacoes_texto": "81 visualizações",
       "visualizacoes": 81,
-      "publicado_texto": "há 6 dias",
+      "publicado_texto": "há 7 dias",
       "duracao": "12:35",
       "curtidas_texto": "3",
       "curtidas": 3,
@@ -116,11 +116,11 @@
       "thumbnail": "https://i.ytimg.com/vi/LZQ4isE188g/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBF75Nd-JeizZr4h3o16CJapebebA",
       "visualizacoes_texto": "51 visualizações",
       "visualizacoes": 51,
-      "publicado_texto": "há 11 dias",
+      "publicado_texto": "há 12 dias",
       "duracao": "8:35",
       "curtidas_texto": "2",
       "curtidas": 2,
-      "comentarios_texto": "0 comentários\nOrdenar por",
+      "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
     {
@@ -131,7 +131,7 @@
       "thumbnail": "https://i.ytimg.com/vi/ht-D4CC7qGQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLAOUzolj_h9htD8g7n5HOcJqmDdLQ",
       "visualizacoes_texto": "20 visualizações",
       "visualizacoes": 20,
-      "publicado_texto": "há 12 dias",
+      "publicado_texto": "há 13 dias",
       "duracao": "16:36",
       "curtidas_texto": "2",
       "curtidas": 2,
@@ -161,7 +161,7 @@
       "thumbnail": "https://i.ytimg.com/vi/J7R3jbRiKNg/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLA9IEjjV13gSmPeLjNileH4Awh5UQ",
       "visualizacoes_texto": "64 visualizações",
       "visualizacoes": 64,
-      "publicado_texto": "há 2 semanas",
+      "publicado_texto": "há 3 semanas",
       "duracao": "23:01",
       "curtidas_texto": "4",
       "curtidas": 4,
@@ -179,9 +179,7 @@
       "publicado_texto": "há 3 semanas",
       "duracao": "24:55",
       "curtidas_texto": "1",
-      "curtidas": 1,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
+      "curtidas": 1
     },
     {
       "video_id": "u9cqKmOZxp4",
@@ -195,6 +193,19 @@
       "duracao": "5:51",
       "curtidas_texto": "1",
       "curtidas": 1,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
+    },
+    {
+      "video_id": "_fSgEm691q8",
+      "tipo": "short",
+      "titulo": "Esse jogo parece LoL 😂",
+      "url": "https://www.youtube.com/watch?v=_fSgEm691q8",
+      "thumbnail": "https://i.ytimg.com/vi/_fSgEm691q8/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDM8xDdnfKhyJnaKFmmTEpcYQz9hA",
+      "curtidas_texto": "2",
+      "curtidas": 2,
+      "visualizacoes_texto": "186 visualizações",
+      "visualizacoes": 186,
       "comentarios_texto": "0 comentários",
       "comentarios": 0
     },
@@ -251,19 +262,6 @@
       "comentarios": 0
     },
     {
-      "video_id": "vocWrOI4Y48",
-      "tipo": "short",
-      "titulo": "Nada do token 😭😭🥺    #shorts #fortniteclips",
-      "url": "https://www.youtube.com/watch?v=vocWrOI4Y48",
-      "thumbnail": "https://i.ytimg.com/vi/vocWrOI4Y48/sardefault.jpg?sqp=-oaymwEoCJUDENAFSFqQAgHyq4qpAxcIARUAAIhC2AEB4gEKCBgQAhgGOAFAAQ==&rs=AOn4CLDL4XYjOOM8poVskm4iHAcfwofz1A",
-      "curtidas_texto": "1",
-      "curtidas": 1,
-      "visualizacoes_texto": "18 visualizações",
-      "visualizacoes": 18,
-      "comentarios_texto": "0 comentários",
-      "comentarios": 0
-    },
-    {
       "video_id": "rwtVcYQrG18",
       "tipo": "live",
       "titulo": "🔴 PTK Virou Cowboy no Overwatch 2! Só Tiro Insano 😂 | AO VIVO",
@@ -284,10 +282,12 @@
       "thumbnail": "https://i.ytimg.com/vi/Hna3uoyhybk/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCqtkdRlTwKI7a_5p5Oyx0vANF6gw",
       "visualizacoes_texto": "22 visualizações",
       "visualizacoes": 22,
-      "publicado_texto": "Transmitido há 7 dias",
+      "publicado_texto": "Transmitido há 8 dias",
       "duracao": "1:17:09",
       "curtidas_texto": "2",
-      "curtidas": 2
+      "curtidas": 2,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     },
     {
       "video_id": "lR3hemIqWwQ",
@@ -297,10 +297,12 @@
       "thumbnail": "https://i.ytimg.com/vi/lR3hemIqWwQ/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLBi29IcrnG4Vb7Ijbk5GK2if21W8A",
       "visualizacoes_texto": "104 visualizações",
       "visualizacoes": 104,
-      "publicado_texto": "Transmitido há 7 dias",
+      "publicado_texto": "Transmitido há 8 dias",
       "duracao": "1:18:51",
       "curtidas_texto": "5",
-      "curtidas": 5
+      "curtidas": 5,
+      "comentarios_texto": "0 comentários",
+      "comentarios": 0
     }
   ],
   "playlists": [
@@ -315,8 +317,8 @@
       "playlist_id": "PLMYIqfMU_LAU",
       "titulo": "Albion Online",
       "url": "https://www.youtube.com/playlist?list=PLMYIqfMU_LAU",
-      "videos_texto": "5 vídeos",
-      "total_videos": 5
+      "videos_texto": "6 vídeos",
+      "total_videos": 6
     },
     {
       "playlist_id": "PLXx5SVgSIDGI",
@@ -484,19 +486,19 @@
     "por_tipo": {
       "video": {
         "quantidade": 10,
-        "visualizacoes_soma": 348,
+        "visualizacoes_soma": 394,
         "curtidas_soma": 18,
         "comentarios_soma": 0,
-        "visualizacoes_media": 34.8,
-        "taxa_engajamento_pct": 5.17
+        "visualizacoes_media": 39.4,
+        "taxa_engajamento_pct": 4.57
       },
       "short": {
         "quantidade": 5,
-        "visualizacoes_soma": 833,
-        "curtidas_soma": 14,
+        "visualizacoes_soma": 1001,
+        "curtidas_soma": 15,
         "comentarios_soma": 0,
-        "visualizacoes_media": 166.6,
-        "taxa_engajamento_pct": 1.68
+        "visualizacoes_media": 200.2,
+        "taxa_engajamento_pct": 1.5
       },
       "live": {
         "quantidade": 3,
@@ -508,13 +510,13 @@
       }
     },
     "videos_analisados": 18,
-    "visualizacoes_soma": 1330,
-    "curtidas_soma": 42,
+    "visualizacoes_soma": 1544,
+    "curtidas_soma": 43,
     "comentarios_soma": 0,
-    "visualizacoes_media": 73.9,
-    "curtidas_media": 2.3,
+    "visualizacoes_media": 85.8,
+    "curtidas_media": 2.4,
     "comentarios_media": 0.0,
-    "taxa_engajamento_pct": 3.16,
+    "taxa_engajamento_pct": 2.78,
     "video_mais_visto": {
       "titulo": "Fortnite em primeira pessoa está ótimo  😱 #shorts",
       "url": "https://www.youtube.com/watch?v=0mCM0jwtL3E",
@@ -527,98 +529,78 @@
     }
   },
   "avisos": [
-    "Contagem de comentários não carregou a tempo no vídeo rwtVcYQrG18.",
-    "Contagem de comentários não carregou a tempo no vídeo Hna3uoyhybk.",
-    "Contagem de comentários não carregou a tempo no vídeo lR3hemIqWwQ."
+    "Contagem de comentários não carregou a tempo no vídeo dS7wPFJTgfM.",
+    "Contagem de comentários não carregou a tempo no vídeo rwtVcYQrG18."
   ],
   "tendencia": {
     "atual": {
       "inscritos": 148,
-      "total_videos": 291,
-      "visualizacoes_totais": 48348
+      "total_videos": 292,
+      "visualizacoes_totais": 48386
     },
     "comparacoes": [
       {
         "janela": "1 dia",
-        "data": "2026-12-20",
+        "data": "2026-12-21",
         "dias": 1,
         "deltas": {
-          "inscritos": 1,
-          "total_videos": 2,
-          "visualizacoes_totais": 33
+          "inscritos": 0,
+          "total_videos": 1,
+          "visualizacoes_totais": 38
         }
       },
       {
         "janela": "7 dias",
-        "data": "2026-12-14",
+        "data": "2026-12-15",
         "dias": 7,
         "deltas": {
           "inscritos": 1,
-          "total_videos": 8,
-          "visualizacoes_totais": 573
+          "total_videos": 7,
+          "visualizacoes_totais": 481
         }
       },
       {
         "janela": "30 dias",
-        "data": "2026-11-21",
+        "data": "2026-11-22",
         "dias": 30,
         "deltas": {
           "inscritos": 14,
-          "total_videos": 31,
-          "visualizacoes_totais": 3938
+          "total_videos": 33,
+          "visualizacoes_totais": 3964
         }
       }
     ]
   },
   "crescimento_videos": {
-    "referencia": "2026-12-20",
+    "referencia": "2026-12-21",
     "destaques": [
+      {
+        "video_id": "I8szHjCFPjs",
+        "titulo": "minha PRIMEIRA vez no ALBION ONLINE ⚔️",
+        "visualizacoes": 52,
+        "delta_visualizacoes": 45,
+        "delta_curtidas": 0
+      },
       {
         "video_id": "y9mbrVvsFx8",
         "titulo": "ENFRENTEI O VERDUGO",
-        "visualizacoes": 15,
-        "delta_visualizacoes": 3,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "AUKta6ZfRAA",
-        "titulo": "que JOGO MARAVILHOSO #shorts",
-        "visualizacoes": 39,
-        "delta_visualizacoes": 1,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "KmpdIRVy3Nk",
-        "titulo": "ACHAMOS O MJOLNIR DO THOR NO FORTNITE!",
-        "visualizacoes": 171,
-        "delta_visualizacoes": 1,
-        "delta_curtidas": 0
-      },
-      {
-        "video_id": "gi2r5tP509Y",
-        "titulo": "ESSE JOGO É UM CAOS!",
-        "visualizacoes": 12,
+        "visualizacoes": 16,
         "delta_visualizacoes": 1,
         "delta_curtidas": 0
       }
     ],
     "novos": [
       {
-        "video_id": "I8szHjCFPjs",
-        "titulo": "minha PRIMEIRA vez no ALBION ONLINE ⚔️",
-        "visualizacoes": 7
-      },
-      {
-        "video_id": "rwtVcYQrG18",
-        "titulo": "🔴 PTK Virou Cowboy no Overwatch 2! Só Tiro Insano 😂 | AO VIVO",
-        "visualizacoes": 23
+        "video_id": "_fSgEm691q8",
+        "titulo": "Esse jogo parece LoL 😂",
+        "visualizacoes": 186
       }
     ]
   },
   "diagnostico": {
     "ok": false,
     "problemas": [
-      "A coleta registrou 3 aviso(s) — veja a seção de avisos."
+      "A coleta registrou 2 aviso(s) — veja a seção de avisos."
     ]
   }
 }
